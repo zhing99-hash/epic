@@ -1,0 +1,23 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]: 史
+      - heading "历史图库" [level=1] [ref=f1e5]
+    - generic [ref=f1e6]:
+      - button "人物档案" [ref=f1e7] [cursor=pointer]
+      - button "关系网" [ref=f1e8] [cursor=pointer]
+      - button "时间轴" [ref=f1e9] [cursor=pointer]
+      - button "事件" [ref=f1e10] [cursor=pointer]
+    - textbox "X-API-Key（存于本机 localStorage）" [ref=f1e12]: hk-admin-abeaf7df2f86f9010876223e
+    - generic [ref=f1e21]:
+      - generic [ref=f1e22]: 篇目 4,024
+      - generic [ref=f1e23]: 段落 336,145
+      - generic [ref=f1e24]: 人物 6,377
+      - generic [ref=f1e25]: 关系 5,646
+      - generic [ref=f1e26]: 带年份事件 1,848
+  - main [ref=f1e13]:
+    - complementary [ref=f1e14]:
+      - generic [ref=f1e15]:
+        - textbox "搜人物名或别名…" [ref=f1e16]
+        - generic [ref=f1e17]: 共 0 人有原文证据
+    - generic [ref=f1e19]: 从左侧选一个人物。 数据实时来自 API 与 SQLite 数据库——每条性格、三观、能力论断都挂在原文引文上。

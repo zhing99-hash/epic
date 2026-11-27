@@ -1,0 +1,170 @@
+{
+  "fetched_at": "2026-11-11T10:46:24",
+  "source": "https://gj.zdic.net/tags/4/",
+  "site": "汉典古籍 gj.zdic.net",
+  "count": 27,
+  "books": [
+    {
+      "title": "旧唐书",
+      "url": "https://gj.zdic.net/shibu/197/",
+      "url_path": "/shibu/197/",
+      "category": "shibu"
+    },
+    {
+      "title": "宋书",
+      "url": "https://gj.zdic.net/shibu/195/",
+      "url_path": "/shibu/195/",
+      "category": "shibu"
+    },
+    {
+      "title": "新唐书",
+      "url": "https://gj.zdic.net/shibu/192/",
+      "url_path": "/shibu/192/",
+      "category": "shibu"
+    },
+    {
+      "title": "三国志",
+      "url": "https://gj.zdic.net/shibu/109/",
+      "url_path": "/shibu/109/",
+      "category": "shibu"
+    },
+    {
+      "title": "晋书",
+      "url": "https://gj.zdic.net/shibu/107/",
+      "url_path": "/shibu/107/",
+      "category": "shibu"
+    },
+    {
+      "title": "南史",
+      "url": "https://gj.zdic.net/shibu/105/",
+      "url_path": "/shibu/105/",
+      "category": "shibu"
+    },
+    {
+      "title": "南齐书",
+      "url": "https://gj.zdic.net/shibu/104/",
+      "url_path": "/shibu/104/",
+      "category": "shibu"
+    },
+    {
+      "title": "清史稿",
+      "url": "https://gj.zdic.net/shibu/103/",
+      "url_path": "/shibu/103/",
+      "category": "shibu"
+    },
+    {
+      "title": "北史",
+      "url": "https://gj.zdic.net/shibu/102/",
+      "url_path": "/shibu/102/",
+      "category": "shibu"
+    },
+    {
+      "title": "梁书",
+      "url": "https://gj.zdic.net/shibu/101/",
+      "url_path": "/shibu/101/",
+      "category": "shibu"
+    },
+    {
+      "title": "汉书",
+      "url": "https://gj.zdic.net/shibu/100/",
+      "url_path": "/shibu/100/",
+      "category": "shibu"
+    },
+    {
+      "title": "旧五代史",
+      "url": "https://gj.zdic.net/shibu/99/",
+      "url_path": "/shibu/99/",
+      "category": "shibu"
+    },
+    {
+      "title": "陈书",
+      "url": "https://gj.zdic.net/shibu/98/",
+      "url_path": "/shibu/98/",
+      "category": "shibu"
+    },
+    {
+      "title": "新五代史",
+      "url": "https://gj.zdic.net/shibu/96/",
+      "url_path": "/shibu/96/",
+      "category": "shibu"
+    },
+    {
+      "title": "魏书",
+      "url": "https://gj.zdic.net/shibu/95/",
+      "url_path": "/shibu/95/",
+      "category": "shibu"
+    },
+    {
+      "title": "史记",
+      "url": "https://gj.zdic.net/shibu/90/",
+      "url_path": "/shibu/90/",
+      "category": "shibu"
+    },
+    {
+      "title": "资治通鉴",
+      "url": "https://gj.zdic.net/shibu/78/",
+      "url_path": "/shibu/78/",
+      "category": "shibu"
+    },
+    {
+      "title": "宋史",
+      "url": "https://gj.zdic.net/shibu/93/",
+      "url_path": "/shibu/93/",
+      "category": "shibu"
+    },
+    {
+      "title": "史记三家注",
+      "url": "https://gj.zdic.net/shibu/92/",
+      "url_path": "/shibu/92/",
+      "category": "shibu"
+    },
+    {
+      "title": "北齐书",
+      "url": "https://gj.zdic.net/shibu/89/",
+      "url_path": "/shibu/89/",
+      "category": "shibu"
+    },
+    {
+      "title": "辽史",
+      "url": "https://gj.zdic.net/shibu/87/",
+      "url_path": "/shibu/87/",
+      "category": "shibu"
+    },
+    {
+      "title": "周书",
+      "url": "https://gj.zdic.net/shibu/86/",
+      "url_path": "/shibu/86/",
+      "category": "shibu"
+    },
+    {
+      "title": "金史",
+      "url": "https://gj.zdic.net/shibu/84/",
+      "url_path": "/shibu/84/",
+      "category": "shibu"
+    },
+    {
+      "title": "隋书",
+      "url": "https://gj.zdic.net/shibu/83/",
+      "url_path": "/shibu/83/",
+      "category": "shibu"
+    },
+    {
+      "title": "元史",
+      "url": "https://gj.zdic.net/shibu/81/",
+      "url_path": "/shibu/81/",
+      "category": "shibu"
+    },
+    {
+      "title": "明史",
+      "url": "https://gj.zdic.net/shibu/79/",
+      "url_path": "/shibu/79/",
+      "category": "shibu"
+    },
+    {
+      "title": "后汉书",
+      "url": "https://gj.zdic.net/shibu/67/",
+      "url_path": "/shibu/67/",
+      "category": "shibu"
+    }
+  ]
+}

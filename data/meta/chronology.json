@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "updated": "2026-11-12",
+  "note": "朝代表与核心史源映射。按 order 顺序逐朝代采集；status 标记进度。史源以纪传体正史为主干（人物/事件/时间密度最高、体例统一），编年体与杂史作补充校验。",
+  "status_values": [
+    "pending",
+    "collecting",
+    "collected",
+    "extracting",
+    "done"
+  ],
+  "dynasties": [
+    {
+      "id": "pre-qin",
+      "order": 1,
+      "name": "先秦",
+      "period": "约前2070—前221",
+      "sub_periods": [
+        "五帝",
+        "夏",
+        "商",
+        "西周",
+        "春秋",
+        "战国"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "史记",
+          "priority": 1,
+          "coverage": "卷一至卷五本纪、先秦各世家与列传",
+          "note": "纪传体通史，先秦人物谱系与事件的主干来源"
+        },
+        {
+          "title": "春秋左传",
+          "priority": 2,
+          "coverage": "春秋时期编年",
+          "note": "春秋段最详，事件精度到年/月/日"
+        },
+        {
+          "title": "国语",
+          "priority": 3,
+          "coverage": "国别体，西周末至春秋",
+          "note": "补充人物言论与政治立场"
+        },
+        {
+          "title": "战国策",
+          "priority": 3,
+          "coverage": "战国纵横家言",
+          "note": "战国段人物辞令与权谋，史料性质需标注"
+        }
+      ],
+      "collected_books": [
+        "史记"
+      ]
+    },
+    {
+      "id": "qin",
+      "order": 2,
+      "name": "秦",
+      "period": "前221—前206",
+      "sub_periods": [
+        "秦统一",
+        "二世"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "史记",
+          "priority": 1,
+          "coverage": "秦本纪、秦始皇本纪、六国年表",
+          "note": "秦史唯一系统记载，与先秦段同书，可复用"
+        }
+      ],
+      "collected_books": [
+        "史记"
+      ]
+    },
+    {
+      "id": "han",
+      "order": 3,
+      "name": "汉",
+      "period": "前202—220",
+      "sub_periods": [
+        "西汉",
+        "新",
+        "东汉"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "史记",
+          "priority": 1,
+          "coverage": "汉初至武帝",
+          "note": "与先秦、秦段同书"
+        },
+        {
+          "title": "汉书",
+          "priority": 1,
+          "coverage": "西汉全期",
+          "note": "西汉最完整，可与史记对勘"
+        },
+        {
+          "title": "后汉书",
+          "priority": 2,
+          "coverage": "东汉全期",
+          "note": "东汉主干"
+        }
+      ],
+      "collected_books": [
+        "史记",
+        "汉书"
+      ]
+    },
+    {
+      "id": "three-kingdoms",
+      "order": 4,
+      "name": "三国",
+      "period": "220—280",
+      "sub_periods": [
+        "魏",
+        "蜀汉",
+        "吴"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "三国志",
+          "priority": 1,
+          "coverage": "魏书、蜀书、吴书",
+          "note": "正文简略，裴注是重要补充，需单列来源"
+        }
+      ],
+      "collected_books": [
+        "三国志"
+      ]
+    },
+    {
+      "id": "jin",
+      "order": 5,
+      "name": "晋",
+      "period": "265—420",
+      "sub_periods": [
+        "西晋",
+        "东晋",
+        "十六国"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "晋书",
+          "priority": 1,
+          "coverage": "两晋及十六国载记",
+          "note": "载记部分保存十六国史料"
+        }
+      ],
+      "collected_books": [
+        "晋书"
+      ]
+    },
+    {
+      "id": "northern-southern",
+      "order": 6,
+      "name": "南北朝",
+      "period": "420—589",
+      "sub_periods": [
+        "南朝宋齐梁陈",
+        "北朝魏齐周"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "宋书",
+          "priority": 2,
+          "coverage": "南朝宋",
+          "note": ""
+        },
+        {
+          "title": "南齐书",
+          "priority": 2,
+          "coverage": "南朝齐",
+          "note": ""
+        },
+        {
+          "title": "梁书",
+          "priority": 2,
+          "coverage": "南朝梁",
+          "note": ""
+        },
+        {
+          "title": "陈书",
+          "priority": 2,
+          "coverage": "南朝陈",
+          "note": ""
+        },
+        {
+          "title": "魏书",
+          "priority": 1,
+          "coverage": "北魏",
+          "note": "北朝最重要"
+        },
+        {
+          "title": "北齐书",
+          "priority": 2,
+          "coverage": "东魏北齐",
+          "note": ""
+        },
+        {
+          "title": "周书",
+          "priority": 2,
+          "coverage": "西魏北周",
+          "note": ""
+        },
+        {
+          "title": "南史",
+          "priority": 3,
+          "coverage": "南朝通史",
+          "note": "与四书对勘，常有增补"
+        },
+        {
+          "title": "北史",
+          "priority": 3,
+          "coverage": "北朝通史",
+          "note": "同上"
+        }
+      ],
+      "collected_books": [
+        "魏书"
+      ]
+    },
+    {
+      "id": "sui",
+      "order": 7,
+      "name": "隋",
+      "period": "581—618",
+      "sub_periods": [
+        "隋文帝",
+        "隋炀帝"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "隋书",
+          "priority": 1,
+          "coverage": "隋全期",
+          "note": "十志保存南北朝制度，价值高于纪传部分"
+        }
+      ],
+      "collected_books": [
+        "隋书"
+      ]
+    },
+    {
+      "id": "tang",
+      "order": 8,
+      "name": "唐",
+      "period": "618—907",
+      "sub_periods": [
+        "初唐",
+        "盛唐",
+        "中唐",
+        "晚唐"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "旧唐书",
+          "priority": 1,
+          "coverage": "唐全期",
+          "note": "保存原始诏诰多，史料性强"
+        },
+        {
+          "title": "新唐书",
+          "priority": 2,
+          "coverage": "唐全期",
+          "note": "欧阳修重书法，评价倾向明显，适合做立场对比"
+        }
+      ],
+      "collected_books": [
+        "旧唐书"
+      ]
+    },
+    {
+      "id": "five-dynasties",
+      "order": 9,
+      "name": "五代十国",
+      "period": "907—979",
+      "sub_periods": [
+        "五代",
+        "十国"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "旧五代史",
+          "priority": 2,
+          "coverage": "五代",
+          "note": "辑佚本"
+        },
+        {
+          "title": "新五代史",
+          "priority": 1,
+          "coverage": "五代十国",
+          "note": "欧阳修私修，褒贬鲜明，人物评价信息密度高"
+        }
+      ],
+      "collected_books": [
+        "新五代史"
+      ]
+    },
+    {
+      "id": "song",
+      "order": 10,
+      "name": "宋辽金",
+      "period": "960—1279",
+      "sub_periods": [
+        "北宋",
+        "南宋",
+        "辽",
+        "金",
+        "西夏"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "宋史",
+          "priority": 1,
+          "coverage": "两宋",
+          "note": "卷帙最巨，人物传最多"
+        },
+        {
+          "title": "辽史",
+          "priority": 2,
+          "coverage": "辽",
+          "note": "篇幅短，史料稀缺"
+        },
+        {
+          "title": "金史",
+          "priority": 2,
+          "coverage": "金",
+          "note": "元人修，体例较整"
+        }
+      ],
+      "collected_books": [
+        "宋史"
+      ]
+    },
+    {
+      "id": "yuan",
+      "order": 11,
+      "name": "元",
+      "period": "1271—1368",
+      "sub_periods": [
+        "蒙古时期",
+        "元朝"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "元史",
+          "priority": 1,
+          "coverage": "元全期",
+          "note": "成书仓促，错漏多，需标注可信度折扣"
+        }
+      ],
+      "collected_books": [
+        "元史"
+      ]
+    },
+    {
+      "id": "ming",
+      "order": 12,
+      "name": "明",
+      "period": "1368—1644",
+      "sub_periods": [
+        "明初",
+        "明中",
+        "明末"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "明史",
+          "priority": 1,
+          "coverage": "明全期",
+          "note": "清修，质量较高，但明清易代人物评价带立场"
+        }
+      ],
+      "collected_books": [
+        "明史"
+      ]
+    },
+    {
+      "id": "qing",
+      "order": 13,
+      "name": "清",
+      "period": "1644—1912",
+      "sub_periods": [
+        "清初",
+        "清中",
+        "晚清"
+      ],
+      "status": "collected",
+      "sources": [
+        {
+          "title": "清史稿",
+          "priority": 1,
+          "coverage": "清全期",
+          "note": "民国修，未定稿；近现代人物评价争议大，stance 必须标注"
+        }
+      ],
+      "collected_books": [
+        "清史稿"
+      ]
+    }
+  ]
+}

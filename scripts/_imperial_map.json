@@ -1,0 +1,2137 @@
+{
+ "三国志-036": {
+  "person_id": "per-曹操",
+  "name": "曹操",
+  "conf": "high",
+  "how": "諱操(exact)",
+  "book": "三国志"
+ },
+ "三国志-037": {
+  "person_id": "per-曹丕",
+  "name": "曹丕",
+  "conf": "high",
+  "how": "諱丕(exact)",
+  "book": "三国志"
+ },
+ "三国志-038": {
+  "person_id": "per-曹丕",
+  "name": "曹丕",
+  "conf": "high",
+  "how": "继承",
+  "book": "三国志"
+ },
+ "三国志-039": {
+  "person_id": "per-曹丕",
+  "name": "曹丕",
+  "conf": "high",
+  "how": "继承",
+  "book": "三国志"
+ },
+ "元史-069": {
+  "person_id": "per-铁木真",
+  "name": "铁木真",
+  "conf": "high",
+  "how": "諱鐵木真(exact)",
+  "book": "元史"
+ },
+ "元史-070": {
+  "person_id": "per-窝阔台",
+  "name": "窝阔台",
+  "conf": "high",
+  "how": "諱窩闊台(exact)",
+  "book": "元史"
+ },
+ "元史-071": {
+  "person_id": "per-蒙哥",
+  "name": "蒙哥",
+  "conf": "high",
+  "how": "諱蒙哥(exact)",
+  "book": "元史"
+ },
+ "元史-072": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "諱忽必烈(exact)",
+  "book": "元史"
+ },
+ "元史-073": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-074": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-075": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-076": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-077": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-078": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-079": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-080": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-081": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-082": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-083": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-084": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-085": {
+  "person_id": "per-忽必烈",
+  "name": "忽必烈",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-086": {
+  "person_id": "per-铁穆耳",
+  "name": "铁穆耳",
+  "conf": "high",
+  "how": "諱鐵穆耳(exact)",
+  "book": "元史"
+ },
+ "元史-087": {
+  "person_id": "per-铁穆耳",
+  "name": "铁穆耳",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-088": {
+  "person_id": "per-铁穆耳",
+  "name": "铁穆耳",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-089": {
+  "person_id": "per-铁穆耳",
+  "name": "铁穆耳",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-090": {
+  "person_id": "per-海山",
+  "name": "海山",
+  "conf": "high",
+  "how": "諱海山(exact)",
+  "book": "元史"
+ },
+ "元史-091": {
+  "person_id": "per-海山",
+  "name": "海山",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-092": {
+  "person_id": "per-爱育黎拔力八达",
+  "name": "爱育黎拔力八达",
+  "conf": "high",
+  "how": "諱愛育黎拔力八(contains)",
+  "book": "元史"
+ },
+ "元史-093": {
+  "person_id": "per-爱育黎拔力八达",
+  "name": "爱育黎拔力八达",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-094": {
+  "person_id": "per-爱育黎拔力八达",
+  "name": "爱育黎拔力八达",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-095": {
+  "person_id": "per-硕德八剌",
+  "name": "硕德八剌",
+  "conf": "high",
+  "how": "諱碩德八剌(exact)",
+  "book": "元史"
+ },
+ "元史-096": {
+  "person_id": "per-硕德八剌",
+  "name": "硕德八剌",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-097": {
+  "person_id": "per-也孙铁木儿",
+  "name": "也孙铁木儿",
+  "conf": "high",
+  "how": "諱也孫鐵木兒(exact)",
+  "book": "元史"
+ },
+ "元史-098": {
+  "person_id": "per-也孙铁木儿",
+  "name": "也孙铁木儿",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-099": {
+  "person_id": "per-和世㻎",
+  "name": "和世㻎",
+  "conf": "high",
+  "how": "諱和世(exact)",
+  "book": "元史"
+ },
+ "元史-100": {
+  "person_id": "per-图帖睦尔",
+  "name": "图帖睦尔",
+  "conf": "high",
+  "how": "諱圖帖睦爾(exact)",
+  "book": "元史"
+ },
+ "元史-101": {
+  "person_id": "per-图帖睦尔",
+  "name": "图帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-102": {
+  "person_id": "per-图帖睦尔",
+  "name": "图帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-103": {
+  "person_id": "per-图帖睦尔",
+  "name": "图帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-104": {
+  "person_id": "per-图帖睦尔",
+  "name": "图帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-105": {
+  "person_id": "per-懿璘质班",
+  "name": "懿璘质班",
+  "conf": "high",
+  "how": "諱懿璘質班(exact)",
+  "book": "元史"
+ },
+ "元史-106": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "帝名妥懽貼睦爾(exact)",
+  "book": "元史"
+ },
+ "元史-107": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-108": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-109": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-110": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-111": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-112": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-113": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-114": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "元史-115": {
+  "person_id": "per-妥懽帖睦尔",
+  "name": "妥懽帖睦尔",
+  "conf": "high",
+  "how": "继承",
+  "book": "元史"
+ },
+ "北齐书-003": {
+  "person_id": "per-元澄",
+  "name": "元澄",
+  "conf": "high",
+  "how": "諱澄(exact)",
+  "book": "北齐书"
+ },
+ "北齐书-004": {
+  "person_id": "per-高洋",
+  "name": "高洋",
+  "conf": "high",
+  "how": "全局复用諱洋(None)",
+  "book": "北齐书"
+ },
+ "北齐书-005": {
+  "person_id": "per-高洋",
+  "name": "高洋",
+  "conf": "high",
+  "how": "继承",
+  "book": "北齐书"
+ },
+ "北齐书-006": {
+  "person_id": "per-高洋",
+  "name": "高洋",
+  "conf": "high",
+  "how": "继承",
+  "book": "北齐书"
+ },
+ "北齐书-007": {
+  "person_id": "per-元湛",
+  "name": "元湛",
+  "conf": "high",
+  "how": "諱湛(exact)",
+  "book": "北齐书"
+ },
+ "南史-001": {
+  "person_id": "per-刘裕",
+  "name": "刘裕",
+  "conf": "high",
+  "how": "諱裕(exact)",
+  "book": "南史"
+ },
+ "南史-002": {
+  "person_id": "per-刘义隆",
+  "name": "刘义隆",
+  "conf": "high",
+  "how": "諱義隆(exact)",
+  "book": "南史"
+ },
+ "南史-003": {
+  "person_id": "per-刘彧",
+  "name": "刘彧",
+  "conf": "high",
+  "how": "諱彧(exact)",
+  "book": "南史"
+ },
+ "南史-004": {
+  "person_id": "per-萧道成",
+  "name": "萧道成",
+  "conf": "high",
+  "how": "諱道成(combo)",
+  "book": "南史"
+ },
+ "南史-005": {
+  "person_id": "per-蕭昭業",
+  "name": "蕭昭業",
+  "conf": "high",
+  "how": "諱昭業(exact)",
+  "book": "南史"
+ },
+ "南史-006": {
+  "person_id": "per-萧衍",
+  "name": "萧衍",
+  "conf": "high",
+  "how": "諱衍(combo)",
+  "book": "南史"
+ },
+ "南史-007": {
+  "person_id": "per-萧衍",
+  "name": "萧衍",
+  "conf": "high",
+  "how": "继承",
+  "book": "南史"
+ },
+ "南史-008": {
+  "person_id": "per-萧纲",
+  "name": "萧纲",
+  "conf": "high",
+  "how": "諱綱(exact)",
+  "book": "南史"
+ },
+ "南史-010": {
+  "person_id": "per-陈顼",
+  "name": "陈顼",
+  "conf": "high",
+  "how": "全局复用諱頊(None)",
+  "book": "南史"
+ },
+ "南齐书-001": {
+  "person_id": "per-萧道成",
+  "name": "萧道成",
+  "conf": "high",
+  "how": "諱道成(combo)",
+  "book": "南齐书"
+ },
+ "南齐书-002": {
+  "person_id": "per-萧道成",
+  "name": "萧道成",
+  "conf": "high",
+  "how": "继承",
+  "book": "南齐书"
+ },
+ "南齐书-003": {
+  "person_id": "per-萧赜",
+  "name": "萧赜",
+  "conf": "high",
+  "how": "諱赜(exact)",
+  "book": "南齐书"
+ },
+ "南齐书-004": {
+  "person_id": "per-萧赜",
+  "name": "萧赜",
+  "conf": "high",
+  "how": "继承",
+  "book": "南齐书"
+ },
+ "南齐书-005": {
+  "person_id": "per-萧赜",
+  "name": "萧赜",
+  "conf": "high",
+  "how": "继承",
+  "book": "南齐书"
+ },
+ "南齐书-006": {
+  "person_id": "per-萧鸾",
+  "name": "萧鸾",
+  "conf": "high",
+  "how": "諱鸾(exact)",
+  "book": "南齐书"
+ },
+ "南齐书-007": {
+  "person_id": "per-萧鸾",
+  "name": "萧鸾",
+  "conf": "high",
+  "how": "继承",
+  "book": "南齐书"
+ },
+ "南齐书-008": {
+  "person_id": "per-蕭寶融",
+  "name": "蕭寶融",
+  "conf": "high",
+  "how": "諱宝融(exact)",
+  "book": "南齐书"
+ },
+ "后汉书-001": {
+  "person_id": "per-刘秀",
+  "name": "刘秀",
+  "conf": "high",
+  "how": "諱秀(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-002": {
+  "person_id": "per-刘秀",
+  "name": "刘秀",
+  "conf": "high",
+  "how": "继承",
+  "book": "后汉书"
+ },
+ "后汉书-003": {
+  "person_id": "per-郑庄",
+  "name": "郑庄",
+  "conf": "high",
+  "how": "諱莊(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-004": {
+  "person_id": "per-刘炟",
+  "name": "刘炟",
+  "conf": "high",
+  "how": "諱炟(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-005": {
+  "person_id": "per-刘肇",
+  "name": "刘肇",
+  "conf": "high",
+  "how": "諱肈(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-006": {
+  "person_id": "per-刘祜",
+  "name": "刘祜",
+  "conf": "high",
+  "how": "諱祜(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-007": {
+  "person_id": "per-劉保",
+  "name": "劉保",
+  "conf": "high",
+  "how": "諱保(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-008": {
+  "person_id": "per-刘志",
+  "name": "刘志",
+  "conf": "high",
+  "how": "諱志(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-009": {
+  "person_id": "per-刘宏",
+  "name": "刘宏",
+  "conf": "high",
+  "how": "諱宏(exact)",
+  "book": "后汉书"
+ },
+ "后汉书-010": {
+  "person_id": "per-刘协",
+  "name": "刘协",
+  "conf": "high",
+  "how": "諱協(exact)",
+  "book": "后汉书"
+ },
+ "周书-001": {
+  "person_id": "per-宇文泰",
+  "name": "宇文泰",
+  "conf": "high",
+  "how": "諱泰(exact)",
+  "book": "周书"
+ },
+ "周书-002": {
+  "person_id": "per-宇文泰",
+  "name": "宇文泰",
+  "conf": "high",
+  "how": "继承",
+  "book": "周书"
+ },
+ "周书-006": {
+  "person_id": "per-宇文泰",
+  "name": "宇文泰",
+  "conf": "high",
+  "how": "继承",
+  "book": "周书"
+ },
+ "周书-007": {
+  "person_id": "per-宇文赟",
+  "name": "宇文赟",
+  "conf": "high",
+  "how": "全局复用諱赟(None)",
+  "book": "周书"
+ },
+ "宋书-001": {
+  "person_id": "per-刘裕",
+  "name": "刘裕",
+  "conf": "high",
+  "how": "諱裕(exact)",
+  "book": "宋书"
+ },
+ "宋书-002": {
+  "person_id": "per-刘裕",
+  "name": "刘裕",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋书"
+ },
+ "宋书-003": {
+  "person_id": "per-刘裕",
+  "name": "刘裕",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋书"
+ },
+ "宋书-004": {
+  "person_id": "per-刘义符",
+  "name": "刘义符",
+  "conf": "high",
+  "how": "諱義符(exact)",
+  "book": "宋书"
+ },
+ "宋书-005": {
+  "person_id": "per-刘义隆",
+  "name": "刘义隆",
+  "conf": "high",
+  "how": "諱義隆(exact)",
+  "book": "宋书"
+ },
+ "宋书-006": {
+  "person_id": "per-刘骏",
+  "name": "刘骏",
+  "conf": "high",
+  "how": "諱駿(exact)",
+  "book": "宋书"
+ },
+ "宋书-007": {
+  "person_id": "per-刘子业",
+  "name": "刘子业",
+  "conf": "high",
+  "how": "諱子業(exact)",
+  "book": "宋书"
+ },
+ "宋书-008": {
+  "person_id": "per-刘彧",
+  "name": "刘彧",
+  "conf": "high",
+  "how": "諱彧(exact)",
+  "book": "宋书"
+ },
+ "宋书-009": {
+  "person_id": "per-刘昱",
+  "name": "刘昱",
+  "conf": "high",
+  "how": "諱昱(exact)",
+  "book": "宋书"
+ },
+ "宋书-010": {
+  "person_id": "per-刘准",
+  "name": "刘准",
+  "conf": "high",
+  "how": "諱準(exact)",
+  "book": "宋书"
+ },
+ "宋史-001": {
+  "person_id": "per-赵匡胤",
+  "name": "赵匡胤",
+  "conf": "high",
+  "how": "諱匡胤(exact)",
+  "book": "宋史"
+ },
+ "宋史-002": {
+  "person_id": "per-赵匡胤",
+  "name": "赵匡胤",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-003": {
+  "person_id": "per-赵匡胤",
+  "name": "赵匡胤",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-004": {
+  "person_id": "per-趙炅",
+  "name": "趙炅",
+  "conf": "high",
+  "how": "諱炅(exact)",
+  "book": "宋史"
+ },
+ "宋史-005": {
+  "person_id": "per-趙炅",
+  "name": "趙炅",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-006": {
+  "person_id": "per-赵恒",
+  "name": "赵恒",
+  "conf": "high",
+  "how": "諱恆(exact)",
+  "book": "宋史"
+ },
+ "宋史-007": {
+  "person_id": "per-赵恒",
+  "name": "赵恒",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-008": {
+  "person_id": "per-赵恒",
+  "name": "赵恒",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-009": {
+  "person_id": "per-赵祯",
+  "name": "赵祯",
+  "conf": "high",
+  "how": "諱禎(exact)",
+  "book": "宋史"
+ },
+ "宋史-010": {
+  "person_id": "per-赵祯",
+  "name": "赵祯",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-011": {
+  "person_id": "per-赵祯",
+  "name": "赵祯",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-012": {
+  "person_id": "per-赵祯",
+  "name": "赵祯",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-013": {
+  "person_id": "per-赵曙",
+  "name": "赵曙",
+  "conf": "high",
+  "how": "諱曙(exact)",
+  "book": "宋史"
+ },
+ "宋史-014": {
+  "person_id": "per-赵顼",
+  "name": "赵顼",
+  "conf": "high",
+  "how": "諱頊(exact)",
+  "book": "宋史"
+ },
+ "宋史-015": {
+  "person_id": "per-赵顼",
+  "name": "赵顼",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-016": {
+  "person_id": "per-赵顼",
+  "name": "赵顼",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-017": {
+  "person_id": "per-赵煦",
+  "name": "赵煦",
+  "conf": "high",
+  "how": "諱煦(exact)",
+  "book": "宋史"
+ },
+ "宋史-018": {
+  "person_id": "per-赵煦",
+  "name": "赵煦",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-019": {
+  "person_id": "per-赵佶",
+  "name": "赵佶",
+  "conf": "high",
+  "how": "諱佶(exact)",
+  "book": "宋史"
+ },
+ "宋史-020": {
+  "person_id": "per-赵佶",
+  "name": "赵佶",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-021": {
+  "person_id": "per-赵佶",
+  "name": "赵佶",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-022": {
+  "person_id": "per-赵佶",
+  "name": "赵佶",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-023": {
+  "person_id": "per-赵桓",
+  "name": "赵桓",
+  "conf": "high",
+  "how": "諱桓(exact)",
+  "book": "宋史"
+ },
+ "宋史-024": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "諱構(exact)",
+  "book": "宋史"
+ },
+ "宋史-025": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-026": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-027": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-028": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-029": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-030": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-031": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-032": {
+  "person_id": "per-赵构",
+  "name": "赵构",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-033": {
+  "person_id": "per-赵昚",
+  "name": "赵昚",
+  "conf": "high",
+  "how": "諱昚(exact)",
+  "book": "宋史"
+ },
+ "宋史-034": {
+  "person_id": "per-赵昚",
+  "name": "赵昚",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-035": {
+  "person_id": "per-赵昚",
+  "name": "赵昚",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-036": {
+  "person_id": "per-赵惇",
+  "name": "赵惇",
+  "conf": "high",
+  "how": "諱惇(exact)",
+  "book": "宋史"
+ },
+ "宋史-037": {
+  "person_id": "per-赵扩",
+  "name": "赵扩",
+  "conf": "high",
+  "how": "諱擴(exact)",
+  "book": "宋史"
+ },
+ "宋史-038": {
+  "person_id": "per-赵扩",
+  "name": "赵扩",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-039": {
+  "person_id": "per-赵扩",
+  "name": "赵扩",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-040": {
+  "person_id": "per-赵扩",
+  "name": "赵扩",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-041": {
+  "person_id": "per-赵昀",
+  "name": "赵昀",
+  "conf": "high",
+  "how": "諱昀(exact)",
+  "book": "宋史"
+ },
+ "宋史-042": {
+  "person_id": "per-赵昀",
+  "name": "赵昀",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-043": {
+  "person_id": "per-赵昀",
+  "name": "赵昀",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-044": {
+  "person_id": "per-赵昀",
+  "name": "赵昀",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-045": {
+  "person_id": "per-赵昀",
+  "name": "赵昀",
+  "conf": "high",
+  "how": "继承",
+  "book": "宋史"
+ },
+ "宋史-046": {
+  "person_id": "per-赵禥",
+  "name": "赵禥",
+  "conf": "high",
+  "how": "諱禥(exact)",
+  "book": "宋史"
+ },
+ "宋史-047": {
+  "person_id": "per-赵昺",
+  "name": "赵昺",
+  "conf": "high",
+  "how": "人工指定",
+  "book": "宋史"
+ },
+ "新唐书-001": {
+  "person_id": "per-李渊",
+  "name": "李渊",
+  "conf": "high",
+  "how": "諱淵(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-002": {
+  "person_id": "per-李世民",
+  "name": "李世民",
+  "conf": "high",
+  "how": "諱世民(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-003": {
+  "person_id": "per-李治",
+  "name": "李治",
+  "conf": "high",
+  "how": "諱治(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-004": {
+  "person_id": "per-武则天",
+  "name": "武则天",
+  "conf": "high",
+  "how": "諱曌(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-005": {
+  "person_id": "per-李旦",
+  "name": "李旦",
+  "conf": "high",
+  "how": "諱旦(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-006": {
+  "person_id": "per-李亨",
+  "name": "李亨",
+  "conf": "high",
+  "how": "諱亨(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-007": {
+  "person_id": "per-李适",
+  "name": "李适",
+  "conf": "high",
+  "how": "諱适(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-008": {
+  "person_id": "per-李恒（唐穆宗）",
+  "name": "李恒（唐穆宗）",
+  "conf": "high",
+  "how": "諱恆(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-009": {
+  "person_id": "per-李漼",
+  "name": "李漼",
+  "conf": "high",
+  "how": "諱漼(exact)",
+  "book": "新唐书"
+ },
+ "新唐书-010": {
+  "person_id": "per-李晔",
+  "name": "李晔",
+  "conf": "high",
+  "how": "諱曄(exact)",
+  "book": "新唐书"
+ },
+ "旧五代史-001": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "諱晃(exact)",
+  "book": "旧五代史"
+ },
+ "旧五代史-002": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧五代史"
+ },
+ "旧五代史-003": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧五代史"
+ },
+ "旧五代史-004": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧五代史"
+ },
+ "旧五代史-005": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧五代史"
+ },
+ "旧五代史-006": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧五代史"
+ },
+ "旧五代史-007": {
+  "person_id": "per-朱温",
+  "name": "朱温",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧五代史"
+ },
+ "旧唐书-001": {
+  "person_id": "per-李渊",
+  "name": "李渊",
+  "conf": "high",
+  "how": "諱淵(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-002": {
+  "person_id": "per-李世民",
+  "name": "李世民",
+  "conf": "high",
+  "how": "諱世民(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-003": {
+  "person_id": "per-李世民",
+  "name": "李世民",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-004": {
+  "person_id": "per-李治",
+  "name": "李治",
+  "conf": "high",
+  "how": "諱治(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-005": {
+  "person_id": "per-李治",
+  "name": "李治",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-006": {
+  "person_id": "per-武则天",
+  "name": "武则天",
+  "conf": "high",
+  "how": "諱曌(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-007": {
+  "person_id": "per-李显",
+  "name": "李显",
+  "conf": "high",
+  "how": "諱顯(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-008": {
+  "person_id": "per-李隆基",
+  "name": "李隆基",
+  "conf": "high",
+  "how": "諱隆基(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-009": {
+  "person_id": "per-李隆基",
+  "name": "李隆基",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-010": {
+  "person_id": "per-李亨",
+  "name": "李亨",
+  "conf": "high",
+  "how": "諱亨(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-011": {
+  "person_id": "per-李豫",
+  "name": "李豫",
+  "conf": "high",
+  "how": "諱豫(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-012": {
+  "person_id": "per-李适",
+  "name": "李适",
+  "conf": "high",
+  "how": "諱適(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-013": {
+  "person_id": "per-李适",
+  "name": "李适",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-014": {
+  "person_id": "per-李诵",
+  "name": "李诵",
+  "conf": "high",
+  "how": "諱誦(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-015": {
+  "person_id": "per-李诵",
+  "name": "李诵",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-016": {
+  "person_id": "per-李恒（唐穆宗）",
+  "name": "李恒（唐穆宗）",
+  "conf": "high",
+  "how": "諱恆(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-017": {
+  "person_id": "per-李湛（唐敬宗）",
+  "name": "李湛（唐敬宗）",
+  "conf": "high",
+  "how": "諱湛(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-018": {
+  "person_id": "per-李湛（唐敬宗）",
+  "name": "李湛（唐敬宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-019": {
+  "person_id": "per-李炎",
+  "name": "李炎",
+  "conf": "high",
+  "how": "諱炎(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-020": {
+  "person_id": "per-李忱",
+  "name": "李忱",
+  "conf": "high",
+  "how": "諱忱(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-021": {
+  "person_id": "per-李忱",
+  "name": "李忱",
+  "conf": "high",
+  "how": "继承",
+  "book": "旧唐书"
+ },
+ "旧唐书-022": {
+  "person_id": "per-李儇",
+  "name": "李儇",
+  "conf": "high",
+  "how": "諱儇(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-023": {
+  "person_id": "per-李晔",
+  "name": "李晔",
+  "conf": "high",
+  "how": "諱曄(exact)",
+  "book": "旧唐书"
+ },
+ "旧唐书-024": {
+  "person_id": "per-李柷",
+  "name": "李柷",
+  "conf": "high",
+  "how": "諱柷(exact)",
+  "book": "旧唐书"
+ },
+ "明史-001": {
+  "person_id": "per-朱元璋",
+  "name": "朱元璋",
+  "conf": "high",
+  "how": "諱元璋(exact)",
+  "book": "明史"
+ },
+ "明史-002": {
+  "person_id": "per-朱元璋",
+  "name": "朱元璋",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-003": {
+  "person_id": "per-朱元璋",
+  "name": "朱元璋",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-004": {
+  "person_id": "per-朱允炆",
+  "name": "朱允炆",
+  "conf": "high",
+  "how": "諱允炆(exact)",
+  "book": "明史"
+ },
+ "明史-005": {
+  "person_id": "per-朱棣",
+  "name": "朱棣",
+  "conf": "high",
+  "how": "諱棣(exact)",
+  "book": "明史"
+ },
+ "明史-006": {
+  "person_id": "per-朱棣",
+  "name": "朱棣",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-007": {
+  "person_id": "per-朱棣",
+  "name": "朱棣",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-008": {
+  "person_id": "per-朱高炽",
+  "name": "朱高炽",
+  "conf": "high",
+  "how": "諱高熾(exact)",
+  "book": "明史"
+ },
+ "明史-009": {
+  "person_id": "per-朱瞻基",
+  "name": "朱瞻基",
+  "conf": "high",
+  "how": "諱瞻基(exact)",
+  "book": "明史"
+ },
+ "明史-010": {
+  "person_id": "per-朱祁镇",
+  "name": "朱祁镇",
+  "conf": "high",
+  "how": "諱祁鎮(exact)",
+  "book": "明史"
+ },
+ "明史-011": {
+  "person_id": "per-朱祁钰",
+  "name": "朱祁钰",
+  "conf": "high",
+  "how": "諱祁鈺(exact)",
+  "book": "明史"
+ },
+ "明史-012": {
+  "person_id": "per-朱祁钰",
+  "name": "朱祁钰",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-013": {
+  "person_id": "per-朱见深",
+  "name": "朱见深",
+  "conf": "high",
+  "how": "諱見深(exact)",
+  "book": "明史"
+ },
+ "明史-014": {
+  "person_id": "per-朱见深",
+  "name": "朱见深",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-015": {
+  "person_id": "per-朱祐樘",
+  "name": "朱祐樘",
+  "conf": "high",
+  "how": "諱祐樘(exact)",
+  "book": "明史"
+ },
+ "明史-016": {
+  "person_id": "per-朱厚照",
+  "name": "朱厚照",
+  "conf": "high",
+  "how": "諱厚照(exact)",
+  "book": "明史"
+ },
+ "明史-017": {
+  "person_id": "per-朱厚熜",
+  "name": "朱厚熜",
+  "conf": "high",
+  "how": "諱厚熜(exact)",
+  "book": "明史"
+ },
+ "明史-018": {
+  "person_id": "per-朱厚熜",
+  "name": "朱厚熜",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-019": {
+  "person_id": "per-朱载坻",
+  "name": "朱载坻",
+  "conf": "high",
+  "how": "諱載 垕(exact)",
+  "book": "明史"
+ },
+ "明史-020": {
+  "person_id": "per-朱翊钧",
+  "name": "朱翊钧",
+  "conf": "high",
+  "how": "諱翊鈞(exact)",
+  "book": "明史"
+ },
+ "明史-021": {
+  "person_id": "per-朱翊钧",
+  "name": "朱翊钧",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "明史-022": {
+  "person_id": "per-朱由校",
+  "name": "朱由校",
+  "conf": "high",
+  "how": "諱由校(exact)",
+  "book": "明史"
+ },
+ "明史-023": {
+  "person_id": "per-朱由检",
+  "name": "朱由检",
+  "conf": "high",
+  "how": "諱由檢(exact)",
+  "book": "明史"
+ },
+ "明史-024": {
+  "person_id": "per-朱由检",
+  "name": "朱由检",
+  "conf": "high",
+  "how": "继承",
+  "book": "明史"
+ },
+ "晋书-001": {
+  "person_id": "per-司马懿",
+  "name": "司马懿",
+  "conf": "high",
+  "how": "諱懿(combo)",
+  "book": "晋书"
+ },
+ "晋书-002": {
+  "person_id": "per-司马师",
+  "name": "司马师",
+  "conf": "high",
+  "how": "全局复用諱師(None)",
+  "book": "晋书"
+ },
+ "晋书-003": {
+  "person_id": "per-司马炎",
+  "name": "司马炎",
+  "conf": "high",
+  "how": "全局复用諱炎(None)",
+  "book": "晋书"
+ },
+ "晋书-004": {
+  "person_id": "per-司马衷",
+  "name": "司马衷",
+  "conf": "high",
+  "how": "全局复用諱衷(None)",
+  "book": "晋书"
+ },
+ "晋书-005": {
+  "person_id": "per-司马炽",
+  "name": "司马炽",
+  "conf": "high",
+  "how": "全局复用諱熾(None)",
+  "book": "晋书"
+ },
+ "晋书-006": {
+  "person_id": "per-司马睿",
+  "name": "司马睿",
+  "conf": "high",
+  "how": "全局复用諱睿(None)",
+  "book": "晋书"
+ },
+ "晋书-007": {
+  "person_id": "per-司马衍",
+  "name": "司马衍",
+  "conf": "high",
+  "how": "諱衍(exact)",
+  "book": "晋书"
+ },
+ "晋书-008": {
+  "person_id": "per-司马聃",
+  "name": "司马聃",
+  "conf": "high",
+  "how": "諱聃(exact)",
+  "book": "晋书"
+ },
+ "晋书-009": {
+  "person_id": "per-司马昱",
+  "name": "司马昱",
+  "conf": "high",
+  "how": "諱昱(exact)",
+  "book": "晋书"
+ },
+ "晋书-010": {
+  "person_id": "per-司马德宗",
+  "name": "司马德宗",
+  "conf": "high",
+  "how": "諱德宗(exact)",
+  "book": "晋书"
+ },
+ "梁书-001": {
+  "person_id": "per-萧衍",
+  "name": "萧衍",
+  "conf": "high",
+  "how": "全局复用諱衍(None)",
+  "book": "梁书"
+ },
+ "梁书-002": {
+  "person_id": "per-萧衍",
+  "name": "萧衍",
+  "conf": "high",
+  "how": "继承",
+  "book": "梁书"
+ },
+ "梁书-003": {
+  "person_id": "per-萧衍",
+  "name": "萧衍",
+  "conf": "high",
+  "how": "继承",
+  "book": "梁书"
+ },
+ "梁书-004": {
+  "person_id": "per-萧纲",
+  "name": "萧纲",
+  "conf": "high",
+  "how": "諱纲(exact)",
+  "book": "梁书"
+ },
+ "清史稿-002": {
+  "person_id": "per-努尔哈齐",
+  "name": "努尔哈齐",
+  "conf": "high",
+  "how": "諱努爾哈齊(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-003": {
+  "person_id": "per-皇太极",
+  "name": "皇太极",
+  "conf": "high",
+  "how": "諱皇太極(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-004": {
+  "person_id": "per-皇太极",
+  "name": "皇太极",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-005": {
+  "person_id": "per-福临（世祖章皇帝）",
+  "name": "福临（世祖章皇帝）",
+  "conf": "high",
+  "how": "諱福臨(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-006": {
+  "person_id": "per-福临（世祖章皇帝）",
+  "name": "福临（世祖章皇帝）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-007": {
+  "person_id": "per-玄烨（圣祖）",
+  "name": "玄烨（圣祖）",
+  "conf": "high",
+  "how": "諱玄燁(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-008": {
+  "person_id": "per-玄烨（圣祖）",
+  "name": "玄烨（圣祖）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-009": {
+  "person_id": "per-玄烨（圣祖）",
+  "name": "玄烨（圣祖）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-010": {
+  "person_id": "per-胤禛（世宗）",
+  "name": "胤禛（世宗）",
+  "conf": "high",
+  "how": "諱胤禛(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-011": {
+  "person_id": "per-弘历（高宗）",
+  "name": "弘历（高宗）",
+  "conf": "high",
+  "how": "諱弘曆(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-012": {
+  "person_id": "per-弘历（高宗）",
+  "name": "弘历（高宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-013": {
+  "person_id": "per-弘历（高宗）",
+  "name": "弘历（高宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-014": {
+  "person_id": "per-弘历（高宗）",
+  "name": "弘历（高宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-015": {
+  "person_id": "per-弘历（高宗）",
+  "name": "弘历（高宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-016": {
+  "person_id": "per-弘历（高宗）",
+  "name": "弘历（高宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-017": {
+  "person_id": "per-颙琰（仁宗）",
+  "name": "颙琰（仁宗）",
+  "conf": "high",
+  "how": "諱顒琰(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-018": {
+  "person_id": "per-旻宁（宣宗）",
+  "name": "旻宁（宣宗）",
+  "conf": "high",
+  "how": "諱旻寧(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-019": {
+  "person_id": "per-旻宁（宣宗）",
+  "name": "旻宁（宣宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-020": {
+  "person_id": "per-旻宁（宣宗）",
+  "name": "旻宁（宣宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-021": {
+  "person_id": "per-奕𬣞（文宗）",
+  "name": "奕𬣞（文宗）",
+  "conf": "high",
+  "how": "諱奕詝(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-022": {
+  "person_id": "per-载淳（穆宗）",
+  "name": "载淳（穆宗）",
+  "conf": "high",
+  "how": "諱載淳(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-023": {
+  "person_id": "per-载淳（穆宗）",
+  "name": "载淳（穆宗）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-024": {
+  "person_id": "per-载湉（德宗·光绪帝）",
+  "name": "载湉（德宗·光绪帝）",
+  "conf": "high",
+  "how": "諱載湉(exact)",
+  "book": "清史稿"
+ },
+ "清史稿-025": {
+  "person_id": "per-载湉（德宗·光绪帝）",
+  "name": "载湉（德宗·光绪帝）",
+  "conf": "high",
+  "how": "继承",
+  "book": "清史稿"
+ },
+ "清史稿-026": {
+  "person_id": "per-溥仪（宣统帝）",
+  "name": "溥仪（宣统帝）",
+  "conf": "high",
+  "how": "帝名溥儀(exact)",
+  "book": "清史稿"
+ },
+ "辽史-001": {
+  "person_id": "per-耶律阿保机",
+  "name": "耶律阿保机",
+  "conf": "high",
+  "how": "諱億(exact)",
+  "book": "辽史"
+ },
+ "辽史-002": {
+  "person_id": "per-耶律阿保机",
+  "name": "耶律阿保机",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-003": {
+  "person_id": "per-耶律德光",
+  "name": "耶律德光",
+  "conf": "high",
+  "how": "諱德光(exact)",
+  "book": "辽史"
+ },
+ "辽史-004": {
+  "person_id": "per-耶律德光",
+  "name": "耶律德光",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-005": {
+  "person_id": "per-耶律阮",
+  "name": "耶律阮",
+  "conf": "high",
+  "how": "諱阮(exact)",
+  "book": "辽史"
+ },
+ "辽史-006": {
+  "person_id": "per-耶律璟",
+  "name": "耶律璟",
+  "conf": "high",
+  "how": "諱璟(exact)",
+  "book": "辽史"
+ },
+ "辽史-007": {
+  "person_id": "per-耶律璟",
+  "name": "耶律璟",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-008": {
+  "person_id": "per-耶律贤",
+  "name": "耶律贤",
+  "conf": "high",
+  "how": "諱賢(exact)",
+  "book": "辽史"
+ },
+ "辽史-009": {
+  "person_id": "per-耶律贤",
+  "name": "耶律贤",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-010": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "諱隆緒(exact)",
+  "book": "辽史"
+ },
+ "辽史-011": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-012": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-013": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-014": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-015": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-016": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-017": {
+  "person_id": "per-耶律隆绪",
+  "name": "耶律隆绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-018": {
+  "person_id": "per-耶律宗真",
+  "name": "耶律宗真",
+  "conf": "high",
+  "how": "諱宗真(exact)",
+  "book": "辽史"
+ },
+ "辽史-019": {
+  "person_id": "per-耶律宗真",
+  "name": "耶律宗真",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-020": {
+  "person_id": "per-耶律宗真",
+  "name": "耶律宗真",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-021": {
+  "person_id": "per-耶律洪基",
+  "name": "耶律洪基",
+  "conf": "high",
+  "how": "諱洪基(exact)",
+  "book": "辽史"
+ },
+ "辽史-022": {
+  "person_id": "per-耶律洪基",
+  "name": "耶律洪基",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-023": {
+  "person_id": "per-耶律洪基",
+  "name": "耶律洪基",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-024": {
+  "person_id": "per-耶律洪基",
+  "name": "耶律洪基",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-025": {
+  "person_id": "per-耶律洪基",
+  "name": "耶律洪基",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-026": {
+  "person_id": "per-耶律洪基",
+  "name": "耶律洪基",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-027": {
+  "person_id": "per-耶律延禧",
+  "name": "耶律延禧",
+  "conf": "high",
+  "how": "諱延禧(exact)",
+  "book": "辽史"
+ },
+ "辽史-028": {
+  "person_id": "per-耶律延禧",
+  "name": "耶律延禧",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-029": {
+  "person_id": "per-耶律延禧",
+  "name": "耶律延禧",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "辽史-030": {
+  "person_id": "per-耶律延禧",
+  "name": "耶律延禧",
+  "conf": "high",
+  "how": "继承",
+  "book": "辽史"
+ },
+ "金史-002": {
+  "person_id": "per-完颜旻",
+  "name": "完颜旻",
+  "conf": "high",
+  "how": "諱旻(exact)",
+  "book": "金史"
+ },
+ "金史-003": {
+  "person_id": "per-完颜晟",
+  "name": "完颜晟",
+  "conf": "high",
+  "how": "諱晟(exact)",
+  "book": "金史"
+ },
+ "金史-004": {
+  "person_id": "per-完颜亶",
+  "name": "完颜亶",
+  "conf": "high",
+  "how": "諱亶(exact)",
+  "book": "金史"
+ },
+ "金史-005": {
+  "person_id": "per-完颜亮",
+  "name": "完颜亮",
+  "conf": "high",
+  "how": "諱迪古乃(exact)",
+  "book": "金史"
+ },
+ "金史-006": {
+  "person_id": "per-完颜雍",
+  "name": "完颜雍",
+  "conf": "high",
+  "how": "諱雍(exact)",
+  "book": "金史"
+ },
+ "金史-007": {
+  "person_id": "per-完颜雍",
+  "name": "完颜雍",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-008": {
+  "person_id": "per-完颜雍",
+  "name": "完颜雍",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-009": {
+  "person_id": "per-完颜璟",
+  "name": "完颜璟",
+  "conf": "high",
+  "how": "諱璟(exact)",
+  "book": "金史"
+ },
+ "金史-010": {
+  "person_id": "per-完颜璟",
+  "name": "完颜璟",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-011": {
+  "person_id": "per-完颜璟",
+  "name": "完颜璟",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-012": {
+  "person_id": "per-完颜璟",
+  "name": "完颜璟",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-013": {
+  "person_id": "per-完颜永济",
+  "name": "完颜永济",
+  "conf": "high",
+  "how": "諱永濟(exact)",
+  "book": "金史"
+ },
+ "金史-014": {
+  "person_id": "per-完颜珣",
+  "name": "完颜珣",
+  "conf": "high",
+  "how": "諱珣(exact)",
+  "book": "金史"
+ },
+ "金史-015": {
+  "person_id": "per-完颜珣",
+  "name": "完颜珣",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-016": {
+  "person_id": "per-完颜珣",
+  "name": "完颜珣",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-017": {
+  "person_id": "per-完颜守绪",
+  "name": "完颜守绪",
+  "conf": "high",
+  "how": "諱守緒(exact)",
+  "book": "金史"
+ },
+ "金史-018": {
+  "person_id": "per-完颜守绪",
+  "name": "完颜守绪",
+  "conf": "high",
+  "how": "继承",
+  "book": "金史"
+ },
+ "金史-019": {
+  "person_id": "per-完颜宗尧",
+  "name": "完颜宗尧",
+  "conf": "high",
+  "how": "諱宗堯(exact)",
+  "book": "金史"
+ },
+ "陈书-005": {
+  "person_id": "per-申伯宗",
+  "name": "申伯宗",
+  "conf": "high",
+  "how": "諱伯宗(contains)",
+  "book": "陈书"
+ },
+ "陈书-006": {
+  "person_id": "per-陈顼",
+  "name": "陈顼",
+  "conf": "high",
+  "how": "全局复用諱顼(None)",
+  "book": "陈书"
+ },
+ "陈书-007": {
+  "person_id": "per-陈叔宝",
+  "name": "陈叔宝",
+  "conf": "high",
+  "how": "全局复用諱叔宝(None)",
+  "book": "陈书"
+ },
+ "隋书-001": {
+  "person_id": "per-杨坚",
+  "name": "杨坚",
+  "conf": "high",
+  "how": "諱堅(combo)",
+  "book": "隋书"
+ },
+ "隋书-002": {
+  "person_id": "per-杨坚",
+  "name": "杨坚",
+  "conf": "high",
+  "how": "继承",
+  "book": "隋书"
+ },
+ "隋书-003": {
+  "person_id": "per-杨广",
+  "name": "杨广",
+  "conf": "high",
+  "how": "全局复用諱廣(None)",
+  "book": "隋书"
+ },
+ "隋书-004": {
+  "person_id": "per-杨广",
+  "name": "杨广",
+  "conf": "high",
+  "how": "继承",
+  "book": "隋书"
+ },
+ "隋书-005": {
+  "person_id": "per-杨侑",
+  "name": "杨侑",
+  "conf": "high",
+  "how": "全局复用諱侑(None)",
+  "book": "隋书"
+ },
+ "魏书-014": {
+  "person_id": "per-元恭",
+  "name": "元恭",
+  "conf": "high",
+  "how": "諱恭(exact)",
+  "book": "魏书"
+ }
+}

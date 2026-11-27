@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>历史图库 · 人物·事件·原文</title>
+<style>
+  :root{
+    --bg:#0a1018; --panel:#111b26; --panel2:#16222f; --line:#223142;
+    --ink:#dce6f2; --dim:#8ba0b8; --dim2:#5f7691;
+    --accent:#d4553d; --gold:#c9a227; --jade:#4a9d8e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;
+    display:flex; flex-direction:column; overflow:hidden;
+  }
+  /* 顶部 */
+  header{
+    display:flex; align-items:center; gap:18px; padding:14px 22px;
+    background:linear-gradient(180deg,#0d1621,#0a1018);
+    border-bottom:1px solid var(--line); flex:0 0 auto;
+  }
+  .brand{display:flex; align-items:baseline; gap:10px}
+  .brand h1{font-size:19px; letter-spacing:3px; font-weight:600}
+  .seal{
+    display:inline-grid; place-items:center; width:26px; height:26px;
+    background:var(--accent); color:#fff; font-size:13px; border-radius:3px;
+    font-family:"STKaiti",KaiTi,serif; transform:rotate(-3deg);
+  }
+  .stats{display:flex; gap:16px; font-size:12px; color:var(--dim); margin-left:auto; font-family:ui-monospace,Consolas,monospace}
+  .stats b{color:var(--gold); font-weight:600}
+  .tabs{display:flex; gap:2px}
+  .tab{
+    padding:6px 14px; font-size:13px; color:var(--dim); cursor:pointer;
+    border:1px solid transparent; border-radius:4px 4px 0 0; background:none;
+    font-family:inherit;
+  }
+  .tab:hover{color:var(--ink); background:#16222f}
+  .tab.on{color:var(--gold); border-color:var(--line); border-bottom-color:transparent; background:var(--panel)}
+
+  /* 主体三栏 */
+  main{flex:1; display:flex; min-height:0}
+  aside{
+    width:290px; flex:0 0 290px; border-right:1px solid var(--line);
+    display:flex; flex-direction:column; background:var(--panel);
+  }
+  .search{padding:12px; border-bottom:1px solid var(--line)}
+  .search input{
+    width:100%; padding:8px 10px; background:#0a1018; border:1px solid var(--line);
+    border-radius:4px; color:var(--ink); font-size:13px; font-family:inherit; outline:none;
+  }
+  .search input:focus{border-color:var(--gold)}
+  .hint{font-size:11px; color:var(--dim2); margin-top:6px; font-family:ui-monospace,monospace}
+  .plist{flex:1; overflow-y:auto; padding:6px}
+  .pitem{
+    display:flex; align-items:baseline; gap:8px; padding:7px 10px; border-radius:4px;
+    cursor:pointer; font-size:13.5px;
+  }
+  .pitem:hover{background:var(--panel2)}
+  .pitem.on{background:#1d2f42; box-shadow:inset 2px 0 0 var(--gold)}
+  .pitem .cnt{margin-left:auto; font-size:11px; color:var(--dim2); font-family:ui-monospace,monospace}
+  .pitem .id{font-size:11px; color:var(--dim2)}
+
+  /* 详情 */
+  section.detail{flex:1; overflow-y:auto; padding:26px 32px; min-width:0}
+  .empty{color:var(--dim2); font-size:14px; line-height:2}
+  .kicker{font-size:12px; color:var(--dim2); letter-spacing:2px; margin-bottom:8px}
+  h2.pname{font-size:30px; letter-spacing:4px; font-weight:600}
+  .alias{margin-top:10px; font-size:13px; color:var(--dim)}
+  .alias span{color:var(--jade)}
+  .badges{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+  .badge{
+    font-size:11.5px; padding:3px 9px; border:1px solid var(--line);
+    border-radius:999px; color:var(--dim); font-family:ui-monospace,monospace;
+  }
+  .badge.gold{color:var(--gold); border-color:#3a3220}
+  .dims{display:flex; gap:10px; flex-wrap:wrap; margin:22px 0 8px}
+  .dim{
+    padding:8px 14px; background:var(--panel); border:1px solid var(--line);
+    border-radius:4px; font-size:12.5px; color:var(--dim); cursor:pointer;
+  }
+  .dim:hover{border-color:var(--gold); color:var(--ink)}
+  .dim.on{background:#1d2f42; color:var(--ink); border-color:#3c4f66}
+  .dim b{color:var(--gold); font-family:ui-monospace,monospace; margin-left:4px}
+  .clist{margin-top:14px; display:flex; flex-direction:column; gap:10px}
+  .claim{
+    background:var(--panel); border:1px solid var(--line); border-left:2px solid var(--jade);
+    border-radius:3px; padding:12px 16px;
+  }
+  .claim .v{font-size:14px; line-height:1.6}
+  .claim .q{
+    margin-top:8px; font-size:13.5px; color:#b9c9da; line-height:1.85;
+    padding-left:12px; border-left:1px solid #2a3b4e;
+  }
+  .claim .m{
+    margin-top:7px; font-size:11px; color:var(--dim2);
+    font-family:ui-monospace,monospace; display:flex; gap:12px; flex-wrap:wrap;
+  }
+  .claim .m .st{color:var(--gold)}
+  .claim .m .conf{color:var(--jade)}
+  .claim{cursor:pointer; transition:border-color .15s}
+  .claim:hover{border-left-color:var(--gold)}
+  .passage{
+    margin-top:10px; padding:12px 14px; background:#0a131c; border:1px solid #1b2a3a;
+    border-radius:3px; font-size:13px; line-height:2; color:#9fb4c9;
+  }
+  .passage .ph{color:var(--gold); background:#3a2f14; padding:0 2px; border-radius:2px}
+  .passage .ph-src{
+    display:block; margin-top:8px; font-size:11px; color:var(--dim2);
+    font-family:ui-monospace,monospace;
+  }
+
+  /* 关系网 */
+  #net{flex:1; position:relative; background:radial-gradient(circle at 50% 40%,#0f1a26,#080d14 70%)}
+  #cv{display:block; width:100%; height:100%}
+  .netctl{
+    position:absolute; left:16px; top:16px; display:flex; gap:8px; align-items:center;
+    font-size:12px; color:var(--dim); font-family:ui-monospace,monospace;
+  }
+  .netctl input{width:150px; padding:6px 9px; background:#0a1018cc; border:1px solid var(--line);
+    border-radius:4px; color:var(--ink); font-family:inherit; outline:none}
+  .legend{position:absolute; right:16px; top:16px; font-size:11.5px; color:var(--dim2);
+    font-family:ui-monospace,monospace; text-align:right; line-height:1.9}
+  .legend i{display:inline-block; width:14px; height:2px; vertical-align:middle; margin-right:6px}
+
+  /* 事件 */
+  .evwrap{flex:1; overflow-y:auto; padding:22px 30px}
+  .ev{padding:11px 14px; border-bottom:1px solid #16222f; display:flex; gap:14px; align-items:baseline}
+  .ev:hover{background:#101a24}
+  .ev .t{font-size:11.5px; color:var(--gold); min-width:130px; font-family:ui-monospace,monospace}
+  .ev .n{font-size:14px}
+  .ev .ty{font-size:11.5px; color:var(--dim2); margin-left:auto; font-family:ui-monospace,monospace}
+  ::-webkit-scrollbar{width:9px;height:9px}
+  ::-webkit-scrollbar-thumb{background:#1e2c3b;border-radius:5px}
+
+  /* ---------- 时间轴 ---------- */
+  .tlwrap{flex:1; display:flex; min-height:0; display:none}
+  .tlmain{flex:1; display:flex; flex-direction:column; min-width:0; padding:16px 22px 10px}
+  .tlside{
+    width:330px; flex:0 0 330px; border-left:1px solid var(--line);
+    background:var(--panel); overflow-y:auto; padding:16px 18px;
+  }
+  .tlbar{display:flex; align-items:center; gap:14px; margin-bottom:10px; flex-wrap:wrap}
+  .tlbar .kicker{margin:0}
+  .tlbar input[type=range]{width:180px; accent-color:var(--accent)}
+  .tlbar .num{font-family:ui-monospace,monospace; font-size:11.5px; color:var(--gold)}
+  #tlsvg{flex:1; min-height:0; width:100%}
+  .tlside h3{font-size:13px; color:var(--gold); letter-spacing:2px; margin-bottom:10px}
+  .tlev{padding:9px 0; border-bottom:1px solid #16222f}
+  .tlev .nm{font-size:14px; margin-bottom:3px}
+  .tlev .mt{font-size:11.5px; color:var(--dim2); font-family:ui-monospace,monospace}
+  .tlev .ps{font-size:11.5px; color:var(--jade); margin-top:3px}
+  .tlev:hover{background:#101a24}
+
+  /* ---------- 画像概要 ---------- */
+  .prof{margin:6px 0 18px; padding:12px 14px; background:#0e1822; border:1px solid var(--line); border-radius:5px}
+  .prof .ph{font-size:11.5px; color:var(--dim2); letter-spacing:2px; margin-bottom:9px}
+  .prow{display:flex; align-items:center; gap:8px; margin-bottom:5px; font-size:11.5px}
+  .prow .lb{width:74px; color:var(--dim); flex:0 0 74px; font-family:ui-monospace,monospace}
+  .prow .tk{flex:1; height:5px; background:#16222f; border-radius:3px; overflow:hidden}
+  .prow .tk i{display:block; height:100%; background:linear-gradient(90deg,#4a9d8e,#c9a227)}
+  .prow .vv{width:20px; text-align:right; color:var(--gold); font-family:ui-monospace,monospace}
+  /* ---- 六轴画像（双极条）——与在线版 web/index.html 保持同一视觉语义 ---- */
+  .tr2{display:flex; align-items:center; gap:9px; margin-bottom:6px; font-size:11.5px}
+  .tr2 .ax{width:52px; flex:0 0 52px; color:var(--dim)}
+  .tr2 .bp{flex:1; position:relative; height:7px; background:#16222f; border-radius:4px}
+  .tr2 .bp:after{content:""; position:absolute; left:50%; top:-1px; bottom:-1px;
+                 width:1px; background:#2b3a4a}
+  .tr2 .bp i{position:absolute; top:0; bottom:0; border-radius:3px}
+  .tr2 .bp i.p{left:50%; background:#c9a227}
+  .tr2 .bp i.n{right:50%; background:#4a9d8e}
+  .tr2 .vv{width:74px; text-align:right; color:var(--gold);
+           font-family:ui-monospace,monospace; white-space:nowrap}
+  .tr2 .vv small{color:var(--dim); font-size:10px}
+  .sub2{font-size:11px; color:var(--dim2); margin:9px 0 4px; letter-spacing:1px}
+  .sitc{display:flex; flex-wrap:wrap; gap:5px; margin:2px 0 6px}
+  .sitc span{display:inline-flex; gap:4px; align-items:center; padding:1px 7px;
+             border-radius:4px; background:#16222f; border:1px solid var(--line);
+             font-size:11px; color:var(--dim)}
+  .sitc span b{color:var(--dim2); font-weight:400}
+  .sitc span em{font-style:normal}
+  .sitc span.p em{color:#c9a227}
+  .sitc span.n em{color:#4a9d8e}
+  .cf2{border-left:2px solid #3a4a5a; padding:4px 0 4px 9px; margin:5px 0;
+       font-size:11.5px; color:var(--dim); line-height:1.6}
+  .cf2.s{border-left-color:#4a9d8e}
+  .cf2 b{color:var(--dim2); font-weight:400}
+  ::-webkit-scrollbar-track{background:transparent}
+  /* ---------- 朝代首屏 ---------- */
+  #dynScreen{
+    position:fixed; inset:54px 0 0 0; z-index:30; background:var(--bg);
+    overflow-y:auto; padding:24px 30px 44px;
+  }
+  #dynScreen.off{display:none}
+  .dyn-hero h1{font-size:23px; letter-spacing:5px; font-weight:600}
+  .dyn-hero p{margin-top:9px; font-size:13px; color:var(--dim); line-height:1.9}
+  .dyn-grid{margin-top:20px; display:grid; grid-template-columns:repeat(auto-fill,minmax(196px,1fr)); gap:13px}
+  .dyn-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:5px;
+    padding:15px 17px; cursor:pointer; transition:border-color .15s;
+  }
+  .dyn-card:hover{border-color:var(--gold)}
+  .dyn-card .dn{font-size:20px; letter-spacing:3px; color:var(--gold)}
+  .dyn-card .dy{margin-top:4px; font-size:11px; color:var(--dim2); font-family:ui-monospace,monospace}
+  .dyn-card .ds{margin-top:11px; font-size:11px; color:var(--dim2); line-height:1.9}
+  .dyn-card .ds b{color:var(--ink); font-weight:600; margin-left:3px; font-family:ui-monospace,monospace}
+  .dyn-card .ds span{margin-right:9px; white-space:nowrap}
+  .dyn-back{
+    display:inline-block; padding:6px 14px; background:var(--panel); border:1px solid var(--line);
+    border-radius:4px; color:var(--dim); font-size:12.5px; cursor:pointer; font-family:inherit;
+  }
+  .dyn-back:hover{border-color:var(--gold); color:var(--ink)}
+  .dyn-head{margin:18px 0 13px; display:flex; align-items:baseline; gap:14px; flex-wrap:wrap}
+  .dyn-head h2{font-size:25px; letter-spacing:4px; font-weight:600}
+  .dyn-head .m{font-size:12.5px; color:var(--dim); font-family:ui-monospace,monospace}
+  .dyn-search{display:flex; align-items:center; gap:14px; margin-bottom:13px; flex-wrap:wrap}
+  .dyn-search input{
+    width:250px; padding:7px 10px; background:#0a1018; border:1px solid var(--line);
+    border-radius:4px; color:var(--ink); font-size:13px; font-family:inherit; outline:none;
+  }
+  .dyn-search input:focus{border-color:var(--gold)}
+  .dyn-search .sort{font-size:11.5px; color:var(--dim2); margin-left:auto; font-family:ui-monospace,monospace}
+  .plist-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(228px,1fr)); gap:11px}
+  .pcard{
+    background:var(--panel); border:1px solid var(--line); border-radius:4px;
+    padding:11px 14px; cursor:pointer; transition:border-color .15s;
+  }
+  .pcard:hover{border-color:var(--gold)}
+  .pcard .pn{font-size:16px; letter-spacing:1px}
+  .pcard .pid{margin-left:7px; font-size:10.5px; color:var(--dim2); font-family:ui-monospace,monospace}
+  .pcard .pm{margin-top:6px; font-size:11px; color:var(--dim2); font-family:ui-monospace,monospace}
+  .pcard.more{cursor:default; text-align:center; font-size:12.5px; color:var(--dim);
+    border-style:dashed; display:flex; align-items:center; justify-content:center}
+  .pcard.more:hover{border-color:var(--line)}
+  /* 朝代归属标签：一个人可横跨多朝代（刘邦＝汉＋秦） */
+  .dyn-tags{display:inline-flex; gap:5px; flex-wrap:wrap; align-items:center; margin-left:10px}
+  .dyn-tag{font-size:11px; color:var(--dim); background:#0e1822; border:1px solid var(--line);
+    padding:1px 8px; border-radius:20px; white-space:nowrap}
+  .dyn-tag.primary{color:var(--gold); border-color:#3a3220; background:#191408}
+  .dyn-tag.same{color:var(--jade); border-color:#2b4742; background:#14201e}
+  .relrow{display:flex; align-items:baseline; gap:10px; padding:7px 10px;
+    border:1px solid var(--line); border-radius:4px; margin-bottom:6px; font-size:13px}
+  .relrow .t{color:var(--gold); font-size:11.5px; min-width:64px;
+    font-family:ui-monospace,monospace}
+  .relrow .o{color:var(--ink); cursor:pointer}
+  .relrow .o:hover{color:var(--gold); text-decoration:underline}
+  .relrow .sub{font-size:11px; color:var(--dim2); font-family:ui-monospace,monospace}
+  /* 关系边的证据强度：quote=引文实证 / context=语境推定（本纪纪年语境推出） */
+  .ev-tag{font-size:11px; padding:1px 8px; border-radius:20px; white-space:nowrap;
+    border:1px solid var(--line)}
+  .ev-tag.quote{color:var(--jade); border-color:#2b4742; background:#14201e}
+  .ev-tag.context{color:#c0a166; border-color:#43351c; background:#221c11}
+  .relrow.context{border-style:dashed}
+  .relrow.context .t{color:#c0a166}
+  .relnote{font-size:11px; color:var(--dim2); margin:2px 0 8px}
+  @media (max-width:820px){
+    aside{width:210px;flex-basis:210px}
+    section.detail{padding:18px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="seal">史</span><h1>历史图库</h1></div>
+  <div class="tabs">
+    <button class="tab on" data-view="person">人物档案</button>
+    <button class="tab" data-view="net">关系网</button>
+    <button class="tab" data-view="timeline">时间轴</button>
+    <button class="tab" data-view="event">事件</button>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <aside id="side">
+    <div class="search">
+      <input id="q" placeholder="搜人物名或别名…" autocomplete="off">
+      <div class="hint">共 <span id="pcount">0</span> 人有原文证据</div>
+    </div>
+    <div class="plist" id="plist"></div>
+  </aside>
+  <section class="detail" id="detail">
+    <div class="empty">
+      从左侧选一个人物。<br>
+      每个人物的性格、三观、能力都挂在原文引文上——没有引文的判断，系统不会收录。
+    </div>
+  </section>
+  <div id="net" style="display:none">
+    <canvas id="cv"></canvas>
+    <div class="netctl">
+      <input id="nq" placeholder="聚焦人名…">
+      <span>拖拽移动 · 滚轮缩放 · 点击查看</span>
+    </div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="evwrap" id="evwrap" style="display:none"></div>
+  <div class="tlwrap" id="tl">
+    <div class="tlmain">
+      <div class="tlbar">
+        <span class="kicker">事件密度时间轴 · 竖条＝该时段事件数 · 点击查看</span>
+        <input type="range" id="tlzoom" min="0" max="5" value="2" step="1">
+        <span class="num" id="tlrange"></span>
+      </div>
+      <svg id="tlsvg"></svg>
+    </div>
+    <div class="tlside" id="tlside">
+      <h3>时段事件</h3>
+      <div class="empty" style="font-size:13px">点击左侧任意竖条查看该时段事件</div>
+    </div>
+  </div>
+  <div id="dynScreen"><div id="dynBody"></div></div>
+</main>
+<script>
+const DATA = /*__DATA__*/{meta:{},persons:[],edges:[],events:[],dynasties:[]};
+
+const P = new Map(DATA.persons.map(p => [p.id, p]));
+const DIM_ORDER = ['性格','三观','能力','关系','官职'];
+const DIM_LABEL = {性格:'性格',三观:'三观',能力:'能力',关系:'关系',官职:'官职'};
+
+/* 三观轴的库内键名带命名空间点号（三观.政治），渲染成小标题会被当成技术字符串。
+   只做显示层映射，不改库内键名，避免与导出/接口口径脱节（在线版同名映射）。 */
+const AXIS_FRIENDLY = {'三观.政治':'政治观', '三观.价值':'价值观', '三观.思想':'思想观'};
+const axisName = a => AXIS_FRIENDLY[a] || a;
+let curDim = null, curPerson = null;
+
+/* 关系邻接表：pid -> Map(对方 id -> {n:总边数, q:引文实证边数, c:语境推定边数})，
+   用于「本人 → 关系人 → 其余」排序，以及区分证据强度。 */
+const REL = new Map();
+function relAdd(a, b, ev){
+  if(!REL.has(a)) REL.set(a, new Map());
+  const m = REL.get(a);
+  const o = m.get(b) || {n:0, q:0, c:0};
+  o.n++;
+  if(ev === 'context') o.c++; else o.q++;
+  m.set(b, o);
+}
+(DATA.edges || []).forEach(e => { relAdd(e.s, e.t, e.e); relAdd(e.t, e.s, e.e); });
+
+/* 朝代上下文：从朝代人物列表进入档案页后保留，决定左侧列表口径 */
+let curDyn = null, curFocus = null;
+
+document.getElementById('stats').innerHTML =
+  `<span>篇目 <b>${DATA.meta.sources.toLocaleString()}</b></span>` +
+  `<span>段落 <b>${DATA.meta.passages.toLocaleString()}</b></span>` +
+  `<span>人物 <b>${DATA.meta.persons_all.toLocaleString()}</b></span>` +
+  `<span>关系 <b>${DATA.meta.edges.toLocaleString()}</b></span>` +
+  `<span title="引文实证＝引文原文直接出现双方关系；语境推定＝本纪纪年语境推出">` +
+  `实证 <b>${(DATA.meta.edges_quote||0).toLocaleString()}</b> / 推定 <b>${(DATA.meta.edges_context||0).toLocaleString()}</b></span>`;
+document.querySelector('.search .hint').textContent =
+  `共 ${DATA.persons.length.toLocaleString()} 人有原文证据`;
+
+/* ---------- 人物列表 ---------- */
+const byClaims = [...DATA.persons].sort((a,b)=>b.claims.length-a.claims.length);
+/* 「本人 → 关系人 → 同朝代其余」的排序；关系人按关系边条数降序。
+   focus 为空时退化为按论断数降序。 */
+function focusSort(rows, focus){
+  const m = focus ? (REL.get(focus) || new Map()) : new Map();
+  const deg = id => (m.get(id) || {n:0}).n;
+  const grp = p => !focus ? 0 : (p.id === focus ? 0 : (m.has(p.id) ? 1 : 2));
+  return rows.slice().sort((a, b) =>
+    grp(a) - grp(b) ||
+    deg(b.id) - deg(a.id) ||
+    b.claims.length - a.claims.length);
+}
+/* 该朝代的人物（一人可跨多朝代，按 dyns 匹配；参数是 dynasty_id） */
+function dynPersons(dyId){
+  return DATA.persons.filter(p => (p.dyns || []).some(d => d.id === dyId));
+}
+function renderList(kw=''){
+  const k = kw.trim();
+  let rows, hint;
+  if (curDyn && !k){
+    rows = dynPersons(curDyn);
+    rows = focusSort(rows, curFocus);
+    const dn = (DATA.dynasties||[]).find(d=>d.id===curDyn);
+    const dname = dn ? dn.name : curDyn;
+    hint = `${dname}人物 · ${curFocus ? '本人 → 关系人 → 同朝代' : '按证据数排序'} · 共 ${rows.length} 人`;
+  } else {
+    rows = k
+      ? DATA.persons.filter(p => p.name.includes(k) || p.aliases.some(a=>a.includes(k)))
+      : byClaims;
+    hint = k ? `匹配 ${rows.length} 人（全库）` : `共 ${rows.length} 人有原文证据`;
+  }
+  document.getElementById('plist').innerHTML = rows.slice(0,300).map(p=>
+    `<div class="pitem" data-id="${p.id}">
+       <span class="id">${p.name}</span>
+       <span class="cnt">${p.claims.length}</span>
+     </div>`).join('') || '<div class="hint" style="padding:12px">无匹配</div>';
+  const hintBox = document.querySelector('.search .hint');
+  if (hintBox) hintBox.textContent = hint;
+}
+document.getElementById('q').addEventListener('input', e=>renderList(e.target.value));
+document.getElementById('plist').addEventListener('click', e=>{
+  const el = e.target.closest('.pitem'); if(!el) return;
+  showPerson(el.dataset.id);
+});
+
+/* ---------- 人物卡 ---------- */
+function showPerson(id){
+  const p = P.get(id); if(!p) return;
+  curPerson = p; curDim = null;
+  curFocus = id;
+  document.querySelectorAll('.pitem').forEach(el=>el.classList.toggle('on', el.dataset.id===id));
+  // 有朝代上下文时，左侧列表换成「该朝代 + 本人置顶」的口径
+  if (curDyn) renderList(document.getElementById('q').value.trim());
+  renderDetail();
+}
+/* 别名兜底过滤：模型偶尔把整句原文或自称写进别名，前端再筛一道 */
+const BAD = new Set(['朕','孤','寡人','吾','我','上','王','帝','皇帝','先帝','太后','大王','君王','主公','君','公']);
+function goodAlias(a){
+  if(!a || a.length>8 || BAD.has(a)) return false;
+  return !/[，。、；：！？「」『』《》〈〉（）\s]/.test(a);
+}
+/* 画像概要：按「性格.X / 三观.X / 能力.X」子维度数证据条数。
+   只做计数，不做极性解释——strength 的正负含义随谓词而异，前端强行解读会造出错觉。 */
+function renderProfile(p){
+  /* ---- 优先：真实的六轴画像（p.tr，由 export.py 从 person_trait 导出）----
+     视觉语义与在线版一致：正值向右（金）、负值向左（青）、
+     色块透明度＝证据可信度。缺轴就不画，不补 0 —— 补 0 会被读成「中性」。 */
+  const tr = p.tr || {};
+  const ax = tr.ax || [];
+  if (ax.length) {
+    let h = `<div class="prof"><div class="ph">性格六轴 · 正值向右（金）、负值向左（青）</div>`;
+    ax.forEach(a=>{
+      const w = Math.min(50, Math.abs(a.s) * 50);
+      const op = (0.4 + 0.6 * (a.c || 0)).toFixed(2);
+      const cls = a.s >= 0 ? 'p' : 'n';
+      h += `<div class="tr2" title="${a.pl} ↔ ${a.nl}｜${a.n} 条（正向 ${a.p} / 反向 ${a.g}），可信度 ${Math.round((a.c||0)*100)}%">
+        <span class="ax">${a.a}</span>
+        <span class="bp"><i class="${cls}" style="width:${w}%;opacity:${op}"></i></span>
+        <span class="vv">${a.s > 0 ? '+' : ''}${a.s.toFixed(2)}<small> ${a.n}条</small></span>
+      </div>`;
+    });
+
+    /* 情境 chip 也要过滤「无极性」：导出时保留 |score|<0.2 的行是为了让人知道
+       「这个事由下证据不显著」，但直接渲染成「其他 0.00」会被读成「中性」，
+       属于无信息噪声。判不出就不画，与六轴口径保持一致。 */
+    const byAx = {};
+    (tr.sit || []).forEach(s=>{
+      if (s.s === null || s.s === undefined || Math.abs(s.s) < 0.2) return;
+      (byAx[s.a] = byAx[s.a] || []).push(s);
+    });
+    const multi = Object.keys(byAx).filter(k => byAx[k].length >= 2);
+    if (multi.length) {
+      h += `<div class="sub2">情境画像 · 同一维度在不同事由上</div>`;
+      multi.forEach(k=>{
+        h += `<div class="sub2" style="margin:5px 0 3px">${axisName(k)}</div><div class="sitc">`;
+        byAx[k].forEach(s=>{
+          h += `<span class="${s.s >= 0 ? 'p' : 'n'}" title="${s.n} 条（正向 ${s.p} / 反向 ${s.g}）">`
+             + `<b>${s.t}</b><em>${s.s > 0 ? '+' : ''}${s.s.toFixed(2)}</em></span>`;
+        });
+        h += `</div>`;
+      });
+    }
+
+    const val = tr.val || [];
+    if (val.length) {
+      h += `<div class="sub2">三观标签</div>`;
+      const g = {};
+      val.forEach(v=>{ (g[v.a] = g[v.a] || []).push(v); });
+      Object.keys(g).forEach(k=>{
+        h += `<div class="sub2" style="margin:5px 0 3px">${axisName(k)}</div><div class="sitc">`;
+        g[k].forEach(v=>{ h += `<span><b>${v.l}</b> <em>${v.n} 条</em></span>`; });
+        h += `</div>`;
+      });
+    }
+
+    const cf = tr.cf || [];
+    const st = cf.filter(c => c.k === '情境差异');
+    const sc = cf.filter(c => c.k === '史料对立');
+    if (st.length) {
+      h += `<div class="sub2">情境差异 ${st.length} 条 · 面对不同事情表现不同</div>`;
+      st.forEach(c=>{ h += `<div class="cf2 s"><b>${c.al || c.a}</b>：${c.d}</div>`; });
+    }
+    if (sc.length) {
+      h += `<div class="sub2">史料对立 ${sc.length} 条 · 不同史书记载相反</div>`;
+      sc.forEach(c=>{ h += `<div class="cf2"><b>${c.al || c.a}</b>：${c.d}</div>`; });
+    }
+    if (tr.np) {
+      h += `<div style="color:var(--dim);font-size:11px;margin-top:7px">`
+         + `另有 ${tr.np} 条性格/三观记载尚未完成语义判定，未计入以上画像。</div>`;
+    }
+    h += `</div>`;
+    return h;
+  }
+
+  /* ---- 兜底：还没有画像数据的人，退回「子维度证据分布」计数 ---- */
+  const sub = {};
+  p.claims.forEach(c=>{
+    const pre = (c.pred||'').split('.')[0];
+    if(!['性格','三观','能力'].includes(pre)) return;
+    const key = c.pred;
+    sub[key] = (sub[key]||0) + 1;
+  });
+  const rows = Object.entries(sub).sort((a,b)=>b[1]-a[1]).slice(0,9);
+  if(!rows.length) return '';
+  const max = rows[0][1];
+  return `<div class="prof">
+    <div class="ph">画像概要 · 子维度证据分布</div>
+    ${rows.map(([k,n])=>`<div class="prow">
+        <span class="lb">${k}</span>
+        <span class="tk"><i style="width:${Math.round(n/max*100)}%"></i></span>
+        <span class="vv">${n}</span>
+      </div>`).join('')}
+  </div>`;
+}
+
+function relRow(r, ctx){
+  const names = (r.o.dyns || []).map(d => d.name).join('·');
+  const same = ctx && (r.o.dyns || []).some(d => d.id === ctx);
+  /* 证据强度：有引文实证的边优先显示；两类都有时并列标出 */
+  const hasQ = r.q > 0, hasC = r.c > 0;
+  const ev = hasQ ? 'quote' : 'context';
+  const evTxt = hasQ && hasC ? `实证 ${r.q} · 推定 ${r.c}`
+                : hasQ ? `实证 ${r.q}` : `推定 ${r.c}`;
+  const tip = hasQ
+    ? '引文原文直接出现双方关系表述'
+    : '语境推定：臣下在本朝皇帝纪年段内被授官或任事，引文通常不含帝王名';
+  return `<div class="relrow ${ev}" data-id="${r.o.id}" title="${tip}">
+    <span class="t">关系 ${r.n}</span>
+    <span class="o" data-id="${r.o.id}">${r.o.name}</span>
+    ${names ? `<span class="dyn-tag${same ? ' same' : ''}">${names}</span>` : ''}
+    <span class="ev-tag ${ev}">${evTxt}</span>
+    <span class="sub">${r.o.claims.length} 条证据</span>
+  </div>`;
+}
+
+function renderDetail(){
+  const p = curPerson; if(!p) return;
+  const dims = {};
+  p.claims.forEach(c=>{ (dims[c.dim] = dims[c.dim] || []).push(c); });
+  const alias = p.aliases.filter(a=>a!==p.name && goodAlias(a));
+  const chapters = (p.chapters||[]).slice(0,6)
+    .map(c=>`${c.book}·${c.title}`).join('、');
+  const shown = curDim ? (dims[curDim]||[]) : p.claims;
+  /* 朝代归属：一个人可能横跨多个朝代（刘邦生于秦、创立汉） */
+  const dynTags = (p.dyns || []).map(d =>
+    `<span class="dyn-tag${d.pri ? ' primary' : ''}" title="论断 ${d.nc} 条 / 提及 ${d.nm} 条${d.pri ? '（主朝代）' : '（兼属）'}">${d.name}</span>`
+  ).join('');
+  /* 关系人：按「证据强度 → 本朝代/跨朝代」分段。
+     语境推定的边强度弱一级，必须与引文实证分开显示，否则关系网密度会被高估。 */
+  const rels = [];
+  const m = REL.get(p.id);
+  if (m) m.forEach((v, oid) => { const q = P.get(oid); if (q) rels.push({o:q, n:v.n, q:v.q, c:v.c}); });
+  const nQ = rels.reduce((s,r)=>s+r.q,0), nC = rels.reduce((s,r)=>s+r.c,0);
+  const hasQ = rels.filter(r => r.q > 0);
+  const onlyC = rels.filter(r => r.q === 0 && r.c > 0);
+  const inOf = rs => curDyn ? rs.filter(r => (r.o.dyns||[]).some(d=>d.id===curDyn)) : rs;
+  const outOf = rs => curDyn ? rs.filter(r => !(r.o.dyns||[]).some(d=>d.id===curDyn)) : [];
+  const relBlock = rels.length ? `
+    <div class="kicker" style="margin-top:22px">关系人 · 共 ${rels.length} 位（引文实证 ${nQ} · 语境推定 ${nC}）</div>
+    ${hasQ.length ? `<div class="kicker" style="margin-top:10px">引文实证 · ${hasQ.length} 位</div>
+      <div class="relnote">引文原文直接出现双方关系表述</div>
+      ${inOf(hasQ).map(r=>relRow(r, curDyn)).join('')}
+      ${outOf(hasQ).length ? '<div class="kicker" style="margin-top:12px">跨朝代关系人</div>'
+        + outOf(hasQ).map(r=>relRow(r, curDyn)).join('') : ''}` : ''}
+    ${onlyC.length ? `<div class="kicker" style="margin-top:12px">语境推定 · ${onlyC.length} 位</div>
+      <div class="relnote">臣下在本朝皇帝纪年段内被授官或任事，据本纪纪年语境推出，引文通常不含帝王名</div>
+      ${inOf(onlyC).map(r=>relRow(r, curDyn)).join('')}
+      ${outOf(onlyC).length ? '<div class="kicker" style="margin-top:12px">跨朝代关系人</div>'
+        + outOf(onlyC).map(r=>relRow(r, curDyn)).join('') : ''}` : ''}` : '';
+  document.getElementById('detail').innerHTML = `
+    <div class="kicker">人物档案</div>
+    <h2 class="pname">${p.name}<span class="dyn-tags">${dynTags}</span></h2>
+    ${alias.length?`<div class="alias">别名：<span>${alias.slice(0,14).join('、')}</span></div>`:''}
+    <div class="badges">
+      ${p.identity?`<span class="badge gold">${p.identity}</span>`:''}
+      <span class="badge">${p.claims.length} 条证据</span>
+      ${chapters?`<span class="badge">见于 ${chapters}</span>`:''}
+    </div>
+    <div class="dims">
+      ${DIM_ORDER.filter(d=>dims[d]).map(d=>
+        `<div class="dim ${curDim===d?'on':''}" data-dim="${d}">${DIM_LABEL[d]}<b>${dims[d].length}</b></div>`
+      ).join('')}
+      <div class="dim ${curDim===null?'on':''}" data-dim="">全部<b>${p.claims.length}</b></div>
+    </div>
+    ${renderProfile(p)}
+    ${relBlock}
+    <div class="clist">
+      ${shown.map(c=>`
+        <div class="claim" data-pid="${c.pid||''}" data-q="${(c.q||'').replace(/"/g,'&quot;')}">
+          <div class="v">${c.val||''}</div>
+          <div class="q">「${c.q}」</div>
+          <div class="m">
+            <span>${c.pred}</span>
+            <span class="st">${c.stance||''}</span>
+            ${c.str!=null?`<span>强度 ${(+c.str).toFixed(2)}</span>`:''}
+            <span>${c.pid} · 点开看原文</span>
+          </div>
+        </div>`).join('') || '<div class="empty">该维度暂无证据</div>'}
+    </div>`;
+  document.querySelectorAll('.relrow .o').forEach(el=>el.onclick=()=>showPerson(el.dataset.id));
+  document.querySelectorAll('.dim').forEach(el=>el.onclick=()=>{
+    curDim = el.dataset.dim || null; renderDetail();
+  });
+  // 点 claim 展开原文整段（已在导出里内嵌，无需联网）
+  document.querySelectorAll('.claim').forEach(el=>el.onclick=()=>{
+    if(el.querySelector('.passage')){ el.querySelector('.passage').remove(); return; }
+    const pid = el.dataset.pid, q = el.dataset.q;
+    const pa = (DATA.passages||{})[pid];
+    if(!pa){ el.insertAdjacentHTML('beforeend','<div class="passage">该段原文未随数据导出</div>'); return; }
+    let html = pa.t.replace(/[&<>]/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+    if(q){
+      const esc = q.replace(/[&<>]/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+      html = html.replace(esc, `<span class="ph">${esc}</span>`);
+    }
+    el.insertAdjacentHTML('beforeend',
+      `<div class="passage">${html}<span class="ph-src">${pa.b}·${pa.c} · ${pid}</span></div>`);
+  });
+}
+
+/* ---------- 朝代首屏 → 朝代人物列表 ---------- */
+let inDyn = false;   // curDyn / curFocus 在上方声明
+function showDyn(on){
+  inDyn = on;
+  document.getElementById('dynScreen').classList.toggle('off', !on);
+  ['side','detail'].forEach(id=>{
+    document.getElementById(id).style.visibility = on ? 'hidden' : '';
+  });
+}
+function dynYear(ys, ye){
+  const f = y => y == null ? '' : (y < 0 ? '前' + (-y) : '' + y);
+  return f(ys) + '–' + f(ye) + '年';
+}
+function dynNum(n){ return (n || 0).toLocaleString('zh-CN'); }
+function renderDynHome(){
+  showDyn(true);
+  curDyn = null;      // 回到朝代首屏 = 离开某个朝代的上下文
+  curFocus = null;
+  renderList();
+  const list = DATA.dynasties || [];
+  const total = list.reduce((a, x) => a + (x.n_person_all != null ? x.n_person_all : x.n_person || 0), 0);
+  const claim = list.reduce((a, x) => a + (x.n_claim || 0), 0);
+  let html = '<div class="dyn-hero"><h1>二十五史 · 人物图谱</h1><p>' +
+    '自先秦至清，' + list.length + ' 个朝代、' + dynNum(total) + ' 位人物、' +
+    dynNum(claim) + ' 条史论断。选一个朝代进入其人物列表。</p></div>';
+  html += '<div class="dyn-grid">' + list.map(d =>
+    '<div class="dyn-card" data-d="' + d.id + '">' +
+      '<div class="dn">' + d.name + '</div>' +
+      '<div class="dy">' + dynYear(d.ys, d.ye) + '</div>' +
+      '<div class="ds">' +
+        '<span>人物<b>' + dynNum(d.n_person_all != null ? d.n_person_all : d.n_person) + '</b></span>' +
+        '<span>论断<b>' + dynNum(d.n_claim) + '</b></span>' +
+        '<span>篇目<b>' + dynNum(d.n_source) + '</b></span>' +
+      '</div>' +
+    '</div>').join('') + '</div>';
+  const body = document.getElementById('dynBody');
+  body.innerHTML = html;
+  body.querySelectorAll('.dyn-card').forEach(c => c.onclick = () => {
+    const d = list.find(x => x.id === c.dataset.d);
+    if (d) openDynasty(d);
+  });
+}
+function openDynasty(dy){
+  curDyn = dy.id;
+  curFocus = null;
+  showDyn(true);
+  let html = '<div class="dyn-back">← 返回朝代列表</div>' +
+    '<div class="dyn-head"><h2>' + dy.name + '</h2><span class="m">' +
+      dynYear(dy.ys, dy.ye) + ' · 有引文人物 ' + dynNum(dy.n_person_claim) +
+      '（库内 ' + dynNum(dy.n_person) + '）' +
+      ' · 论断 ' + dynNum(dy.n_claim) + ' · 篇目 ' + dynNum(dy.n_source) +
+    '</span></div>' +
+    '<div class="dyn-search"><input id="dynq" placeholder="在' + dy.name + '人物中搜索">' +
+    '<span class="sort">按论断数排序</span></div>' +
+    '<div class="plist-grid" id="dynGrid"></div>';
+  const body = document.getElementById('dynBody');
+  body.innerHTML = html;
+  body.querySelector('.dyn-back').onclick = () => renderDynHome();
+  const q = document.getElementById('dynq');
+  q.oninput = () => renderDynPersons(dy, q.value);
+  renderDynPersons(dy, '');
+}
+function renderDynPersons(dy, kw){
+  const k = (kw || '').trim();
+  let rows = dynPersons(dy.id);
+  if (k) rows = rows.filter(p => p.name.includes(k) || p.aliases.some(a => a.includes(k)));
+  // focusSort 已含「本人 → 关系人 → 其余（按论断数）」，不要再二次排序
+  rows = focusSort(rows, k ? null : curFocus);
+  const shown = rows.slice(0, 300);
+  const grid = document.getElementById('dynGrid');
+  if (!shown.length) {
+    grid.innerHTML = '<div class="empty" style="grid-column:1/-1">无匹配人物</div>';
+    return;
+  }
+  grid.innerHTML = shown.map(p =>
+    '<div class="pcard" data-id="' + p.id + '">' +
+      '<div><span class="pn">' + p.name + '</span>' +
+      '<span class="pid">' + (p.identity || '') + '</span></div>' +
+      '<div class="pm">' + p.claims.length + ' 条论断</div>' +
+    '</div>').join('') +
+    (rows.length > shown.length
+      ? '<div class="pcard more">仅显示前 300 位，该朝代共 ' + dynNum(rows.length) + ' 位</div>'
+      : '');
+  grid.querySelectorAll('.pcard[data-id]').forEach(c => c.onclick = () => {
+    showDyn(false);
+    switchView('person');
+    showPerson(c.dataset.id);
+  });
+}
+
+/* ---------- 视图切换 ---------- */
+function switchView(v){
+  if(inDyn) showDyn(false);
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on', x.dataset.view===v));
+  document.getElementById('side').style.display = v==='person' ? 'flex' : 'none';
+  document.getElementById('detail').style.display = v==='person' ? 'block' : 'none';
+  document.getElementById('net').style.display = v==='net' ? 'block' : 'none';
+  document.getElementById('evwrap').style.display = v==='event' ? 'block' : 'none';
+  document.getElementById('tl').style.display = v==='timeline' ? 'flex' : 'none';
+  if(v==='net') startNet();
+  if(v==='event') renderEvents();
+  if(v==='timeline') renderTimeline();
+}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>switchView(t.dataset.view));
+document.getElementById('tlzoom').addEventListener('input', renderTimeline);
+window.addEventListener('resize', ()=>{ if(document.getElementById('tl').style.display==='flex') renderTimeline(); });
+
+document.querySelector('.brand').style.cursor = 'pointer';
+document.querySelector('.brand').onclick = () => renderDynHome();
+
+/* ---------- 时间轴 ---------- */
+const TL_STEPS = [1, 5, 10, 25, 50, 100];   // 每格代表多少年
+let tlBuckets = [], tlStep = 10;
+
+function ylabel(y){
+  return y < 0 ? `前${-y}` : `${y}`;
+}
+function renderTimeline(){
+  const svg = document.getElementById('tlsvg');
+  const evs = DATA.events.filter(e => typeof e.year === 'number');
+  const side = document.getElementById('tlside');
+  if(!evs.length){
+    svg.innerHTML = '';
+    side.innerHTML = '<h3>时段事件</h3><div class="empty" style="font-size:13px">' +
+      '尚无结构化年份。<br>运行 <code>scripts/backfill_years.py</code> 回填后，此视图才能按公元纪年排布。' +
+      '<br><br>已抽取的事件保留原始纪年表述，可在「事件」页按原文时间查阅。</div>';
+    return;
+  }
+  tlStep = TL_STEPS[+document.getElementById('tlzoom').value] || 10;
+  const minY = Math.min(...evs.map(e=>e.year));
+  const maxY = Math.max(...evs.map(e=>e.year));
+  const start = Math.floor(minY / tlStep) * tlStep;
+  const end   = Math.ceil(maxY / tlStep) * tlStep;
+  const nb = Math.max(1, Math.round((end - start) / tlStep));
+
+  tlBuckets = Array.from({length: nb}, (_, i) => {
+    const y0 = start + i * tlStep, y1 = y0 + tlStep;
+    return { y0, y1, evs: evs.filter(e => e.year >= y0 && e.year < y1) };
+  });
+  const maxC = Math.max(...tlBuckets.map(b=>b.evs.length), 1);
+
+  const W = svg.clientWidth || 900, H = svg.clientHeight || 420;
+  const L = 44, R = 16, T = 16, B = 36;
+  const pw = W - L - R, ph = H - T - B;
+  const step = pw / nb;
+  // 柱宽上限 26px：只有一两个时段时若按 pw/nb 铺满，会变成一块巨型色块
+  const bw = Math.min(26, Math.max(2.5, step * 0.72));
+
+  let s = '';
+  // 基线
+  s += `<line x1="${L}" y1="${T+ph}" x2="${W-R}" y2="${T+ph}" stroke="#223142"/>`;
+  // 竖向网格与年份刻度
+  const labelEvery = Math.max(1, Math.round(nb / 12));
+  tlBuckets.forEach((b, i) => {
+    const x = L + i * step + step/2;
+    if(i % labelEvery === 0){
+      s += `<line x1="${x}" y1="${T}" x2="${x}" y2="${T+ph}" stroke="#16222f"/>`;
+      s += `<text x="${x}" y="${H-14}" fill="#5f7691" font-size="10.5" text-anchor="middle">${ylabel(b.y0)}</text>`;
+    }
+    const n = b.evs.length;
+    if(!n) return;
+    const h = Math.max(2, n / maxC * ph);
+    const y = T + ph - h;
+    s += `<rect class="tlb" data-i="${i}" x="${L + i*step + (step-bw)/2}" y="${y}" width="${bw}" height="${h}" rx="1.5"
+            fill="${n === maxC ? '#d4553d' : '#4a9d8e'}" opacity="0.85" style="cursor:pointer">
+            <title>${ylabel(b.y0)} 至 ${ylabel(b.y1)}：${n} 事件</title></rect>`;
+    if(n / maxC > 0.55){
+      s += `<text x="${x}" y="${y-4}" fill="#8ba0b8" font-size="10" text-anchor="middle">${n}</text>`;
+    }
+  });
+  // y 轴
+  s += `<text x="${L-8}" y="${T+10}" fill="#5f7691" font-size="10.5" text-anchor="end">${maxC}</text>`;
+  s += `<text x="${L-8}" y="${T+ph}" fill="#5f7691" font-size="10.5" text-anchor="end">0</text>`;
+  svg.innerHTML = s;
+  document.getElementById('tlrange').textContent =
+    `${ylabel(start)} — ${ylabel(end)} · 每格 ${tlStep} 年 · ${evs.length} 条有纪年事件`;
+
+  svg.querySelectorAll('.tlb').forEach(el=>{
+    el.onclick = () => showBucket(+el.dataset.i);
+  });
+}
+
+function showBucket(i){
+  const b = tlBuckets[i]; if(!b) return;
+  const list = b.evs.slice().sort((a,c)=>a.year-c.year);
+  document.getElementById('tlside').innerHTML =
+    `<h3>${ylabel(b.y0)} — ${ylabel(b.y1)} · ${list.length} 事</h3>` +
+    list.map(e=>`<div class="tlev">
+        <div class="nm">${e.name}</div>
+        <div class="mt">${e.year<0?'前'+(-e.year):e.year} 年 · ${e.time||'—'}${e.type?' · '+e.type:''}</div>
+        ${(e.ps&&e.ps.length)?`<div class="ps">${e.ps.join(' · ')}</div>`:''}
+      </div>`).join('');
+}
+
+/* ---------- 事件 ---------- */
+function renderEvents(){
+  const evs = [...DATA.events].sort((a,b)=>b.n-a.n).slice(0,400);
+  document.getElementById('evwrap').innerHTML =
+    `<div class="kicker" style="margin-bottom:14px">按出现段落数排序 · 共 ${DATA.events.length} 条</div>` +
+    evs.map(e=>`<div class="ev">
+      <span class="t">${e.time||'时间未载'}</span>
+      <span class="n">${e.name}</span>
+      <span class="ty">${e.type||''} · ${e.n}段</span>
+    </div>`).join('');
+}
+
+/* ---------- 关系网（简易力导向） ---------- */
+const CV = document.getElementById('cv');
+const ctx = CV.getContext('2d');
+let nodes = [], links = [], raf = null, scale = 1, tx = 0, ty = 0, dragNode = null;
+
+function startNet(){
+  if(raf) return;
+  resizeCanvas();       // 必须先量画布，再算布局：顺序反了会让所有节点坐标塌到 (0,0)
+  buildNet();
+  loop();
+}
+function resizeCanvas(){
+  const r = CV.parentElement.getBoundingClientRect();
+  CV.width = r.width * devicePixelRatio; CV.height = r.height * devicePixelRatio;
+  CV.style.width = r.width+'px'; CV.style.height = r.height+'px';
+  ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+}
+window.addEventListener('resize', ()=>{ if(raf) resizeCanvas(); });
+
+function buildNet(){
+  // 只取证据最多的 240 人，避免小白球糊成一团
+  const top = byClaims.slice(0, 240).map(p=>p.id);
+  const keep = new Set(top);
+  const W = CV.width/devicePixelRatio, H = CV.height/devicePixelRatio;
+  const n = top.map((id,i)=>{
+    const a = i/top.length*Math.PI*2, r = 90 + Math.random()*70;
+    return { id, p: P.get(id), x: W/2 + Math.cos(a)*r, y: H/2 + Math.sin(a)*r, vx:0, vy:0 };
+  });
+  const idx = new Map(n.map((x,i)=>[x.id,i]));
+  const seen = new Map();
+  const l = [];
+  DATA.edges.forEach(e=>{
+    if(!keep.has(e.s)||!keep.has(e.t)) return;
+    const k = [e.s,e.t].sort().join('|');
+    /* 同一对人多条边只画一条：优先取引文实证（强度更高）那条 */
+    const prev = seen.get(k);
+    if(prev){
+      if(prev.e !== 'context' || e.e === 'context') return;
+      l[prev.i] = {a: idx.get(e.s), b: idx.get(e.t), r: e.r, e: e.e};
+      prev.e = e.e;
+      return;
+    }
+    seen.set(k, {e: e.e, i: l.length});
+    l.push({a: idx.get(e.s), b: idx.get(e.t), r: e.r, e: e.e});
+  });
+  // 剔除孤立节点：没有边的人在关系图里只是噪音
+  const linked = new Set();
+  l.forEach(x=>{ linked.add(x.a); linked.add(x.b); });
+  const keepIdx = [...linked].sort((a,b)=>a-b);
+  const remap = new Map(keepIdx.map((old,i)=>[old,i]));
+  nodes = keepIdx.map(old=>n[old]);
+  links = l.map(x=>({a: remap.get(x.a), b: remap.get(x.b), r: x.r, e: x.e}));
+  const lc = {'关系.亲属':'#d4553d','关系.敌对':'#8e5a9e','关系.君臣':'#c9a227','关系.同僚':'#4a9d8e'};
+  const nCtx = links.filter(x=>x.e === 'context').length;
+  document.getElementById('legend').innerHTML = Object.entries(lc)
+    .map(([k,v])=>`<div><i style="background:${v}"></i>${k}</div>`).join('') +
+    `<div style="margin-top:8px;color:#3f5570">共 ${nodes.length} 人 / ${links.length} 边` +
+    `（语境推定 ${nCtx} 条虚线）</div>`;
+  window.__lc = lc;
+  // 预收敛：先空跑 260 轮再显示，避免看到一团乱麻慢慢散开
+  for(let i=0;i<260;i++) step();
+  nodes.forEach(n=>{ n.vx=0; n.vy=0; });
+  fitView();
+}
+/* 自动居中缩放：把整张图塞进画布，而不是让节点飘在角落 */
+function fitView(){
+  if(!nodes.length) return;
+  const W = CV.width/devicePixelRatio, H = CV.height/devicePixelRatio;
+  const xs = nodes.map(n=>n.x), ys = nodes.map(n=>n.y);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const pad = 70;
+  scale = Math.min((W-pad*2)/Math.max(1,x1-x0), (H-pad*2)/Math.max(1,y1-y0), 1.4);
+  if(!isFinite(scale) || scale <= 0.05) scale = 1;
+  tx = W/2 - (x0+x1)/2*scale;
+  ty = H/2 - (y0+y1)/2*scale;
+}
+function loop(){
+  step();
+  draw();
+  raf = requestAnimationFrame(loop);
+}
+function step(){
+  const W = CV.width/devicePixelRatio, H = CV.height/devicePixelRatio;
+  const cx = W/2, cy = H/2;
+  nodes.forEach(n=>{
+    // 向心：距离越远拉力越大（幂律），防止节点飘到画布边缘
+    let fx = (cx-n.x)*0.010, fy = (cy-n.y)*0.010;
+    n.vx=(n.vx+fx)*0.72; n.vy=(n.vy+fy)*0.72;
+  });
+  // 局部斥力：只算近邻，远距离不产生长直线拉伸
+  for(let i=0;i<nodes.length;i++){
+    const a = nodes[i];
+    for(let j=i+1;j<nodes.length;j++){
+      const b = nodes[j];
+      let dx=a.x-b.x, dy=a.y-b.y, d2=dx*dx+dy*dy;
+      if(d2>14000 || d2===0) continue;
+      const f = 340/d2;
+      dx*=f; dy*=f;
+      a.vx+=dx; a.vy+=dy; b.vx-=dx; b.vy-=dy;
+    }
+  }
+  links.forEach(l=>{
+    const a=nodes[l.a], b=nodes[l.b];
+    let dx=b.x-a.x, dy=b.y-a.y, d=Math.hypot(dx,dy)||1;
+    const f=(d-48)*0.045;                 // 理想边长 62px
+    dx/=d; dy/=d;
+    a.vx+=dx*f; a.vy+=dy*f; b.vx-=dx*f; b.vy-=dy*f;
+  });
+  nodes.forEach(n=>{
+    if(n===dragNode) return;
+    const sp = Math.hypot(n.vx,n.vy), cap = 14;
+    if(sp>cap){ n.vx = n.vx/sp*cap; n.vy = n.vy/sp*cap; }
+    n.x += n.vx; n.y += n.vy;
+    n.vx *= 0.70; n.vy *= 0.70;
+  });
+}
+function draw(){
+  const W = CV.width/devicePixelRatio, H = CV.height/devicePixelRatio;
+  ctx.clearRect(0,0,W,H);
+  ctx.save(); ctx.translate(tx,ty); ctx.scale(scale,scale);
+  const lc = window.__lc || {};
+  ctx.lineWidth = 0.7;
+  links.forEach(l=>{
+    const a=nodes[l.a], b=nodes[l.b];
+    /* 语境推定的边画虚线并压暗：强度弱一级，不能和引文实证的实线混为一谈 */
+    const isCtx = l.e === 'context';
+    ctx.strokeStyle = (lc[l.r]||'#2a3b4e') + (isCtx ? '33' : '88');
+    ctx.setLineDash(isCtx ? [4,4] : []);
+    ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+  });
+  ctx.setLineDash([]);
+  nodes.forEach(n=>{
+    const r = 3 + Math.min(9, Math.sqrt(n.p.claims.length));
+    ctx.beginPath(); ctx.arc(n.x,n.y,r,0,7);
+    ctx.fillStyle = n===dragNode ? '#fff' : '#7fa6c9';
+    ctx.fill();
+    if(n.p.claims.length > 25 || scale > 1.6){
+      ctx.fillStyle='#a9bdd3'; ctx.font='10px ui-monospace,monospace';
+      ctx.fillText(n.p.name, n.x+r+3, n.y+3);
+    }
+  });
+  ctx.restore();
+}
+/* 交互 */
+let down=null, moved=false;
+CV.addEventListener('mousedown', e=>{
+  down={x:e.offsetX,y:e.offsetY,tx,ty}; moved=false;
+  const n = pick(e.offsetX, e.offsetY); if(n) dragNode=n;
+});
+CV.addEventListener('mousemove', e=>{
+  if(down){
+    const dx=e.offsetX-down.x, dy=e.offsetY-down.y;
+    if(Math.abs(dx)+Math.abs(dy)>3) moved=true;
+    if(dragNode){ dragNode.x=(e.offsetX-tx)/scale; dragNode.y=(e.offsetY-ty)/scale; }
+    else { tx=down.tx+dx; ty=down.ty+dy; }
+  }
+});
+window.addEventListener('mouseup', e=>{
+  if(down && !moved){
+    const n = pick(down.x, down.y);
+    if(n){ showPerson(n.id); document.querySelector('[data-view="person"]').click(); }
+  }
+  down=null; dragNode=null;
+});
+CV.addEventListener('wheel', e=>{
+  e.preventDefault();
+  const f = e.deltaY<0 ? 1.12 : 0.89;
+  const nx=(e.offsetX-tx)/scale, ny=(e.offsetY-ty)/scale;
+  scale=Math.min(4,Math.max(0.25,scale*f));
+  tx=e.offsetX-nx*scale; ty=e.offsetY-ny*scale;
+},{passive:false});
+function pick(mx,my){
+  const x=(mx-tx)/scale, y=(my-ty)/scale;
+  let best=null, bd=200;
+  nodes.forEach(n=>{ const d=(n.x-x)**2+(n.y-y)**2; if(d<bd){ bd=d; best=n; } });
+  return best;
+}
+
+/* ---------- 默认打开证据最多的人；默认进朝代首屏 ---------- */
+renderList();
+if(byClaims.length) showPerson(byClaims[0].id);
+const startView = (location.hash||'').replace('#','');
+if(['net','event','timeline'].includes(startView)) switchView(startView);
+else renderDynHome();
+</script>
+</body>
+</html>

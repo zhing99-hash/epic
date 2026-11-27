@@ -1,0 +1,130 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3] [cursor=pointer]:
+      - generic [ref=f1e4]: 史
+      - generic [ref=f1e5]: 历史图谱
+    - navigation [ref=f1e6]:
+      - button "人物档案" [ref=f1e7] [cursor=pointer]
+      - button "关系网" [ref=f1e8] [cursor=pointer]
+      - button "时间轴" [ref=f1e9] [cursor=pointer]
+      - button "事件" [ref=f1e10] [cursor=pointer]
+      - button "原文检索" [ref=f1e11] [cursor=pointer]
+    - generic [ref=f1e26]:
+      - generic [ref=f1e27]: 篇目 4,024
+      - generic [ref=f1e28]: 段落 336,145
+      - generic [ref=f1e29]: 人物 32,633
+      - generic [ref=f1e30]: 论断 116,737
+      - generic [ref=f1e31]: 关系 7,910
+  - generic [ref=f1e32]:
+    - generic [ref=f1e33]:
+      - heading "二十五史 · 人物图谱" [level=1] [ref=f1e34]
+      - paragraph [ref=f1e35]: 自先秦至清，15 个朝代、32,633 位人物、116,737 条史论断。选一个朝代进入其人物列表。
+    - generic [ref=f1e36]:
+      - generic [ref=f1e37] [cursor=pointer]:
+        - generic [ref=f1e38]: 先秦
+        - generic [ref=f1e39]: 前2070–前221年
+        - generic [ref=f1e40]:
+          - generic [ref=f1e41]: 人物 231
+          - generic [ref=f1e42]: 论断 422
+          - generic [ref=f1e43]: 篇目 4
+      - generic [ref=f1e44] [cursor=pointer]:
+        - generic [ref=f1e45]: 秦
+        - generic [ref=f1e46]: 前221–前206年
+        - generic [ref=f1e47]:
+          - generic [ref=f1e48]: 人物 212
+          - generic [ref=f1e49]: 论断 676
+          - generic [ref=f1e50]: 篇目 3
+      - generic [ref=f1e51] [cursor=pointer]:
+        - generic [ref=f1e52]: 汉
+        - generic [ref=f1e53]: 前202–220年
+        - generic [ref=f1e54]:
+          - generic [ref=f1e55]: 人物 4,450
+          - generic [ref=f1e56]: 论断 11,303
+          - generic [ref=f1e57]: 篇目 363
+      - generic [ref=f1e58] [cursor=pointer]:
+        - generic [ref=f1e59]: 三国
+        - generic [ref=f1e60]: 220–280年
+        - generic [ref=f1e61]:
+          - generic [ref=f1e62]: 人物 2,005
+          - generic [ref=f1e63]: 论断 9,029
+          - generic [ref=f1e64]: 篇目 65
+      - generic [ref=f1e65] [cursor=pointer]:
+        - generic [ref=f1e66]: 晋
+        - generic [ref=f1e67]: 265–420年
+        - generic [ref=f1e68]:
+          - generic [ref=f1e69]: 人物 1,216
+          - generic [ref=f1e70]: 论断 3,212
+          - generic [ref=f1e71]: 篇目 130
+      - generic [ref=f1e72] [cursor=pointer]:
+        - generic [ref=f1e73]: 南北朝
+        - generic [ref=f1e74]: 420–589年
+        - generic [ref=f1e75]:
+          - generic [ref=f1e76]: 人物 2,481
+          - generic [ref=f1e77]: 论断 3,755
+          - generic [ref=f1e78]: 篇目 663
+      - generic [ref=f1e79] [cursor=pointer]:
+        - generic [ref=f1e80]: 隋
+        - generic [ref=f1e81]: 581–618年
+        - generic [ref=f1e82]:
+          - generic [ref=f1e83]: 人物 429
+          - generic [ref=f1e84]: 论断 766
+          - generic [ref=f1e85]: 篇目 85
+      - generic [ref=f1e86] [cursor=pointer]:
+        - generic [ref=f1e87]: 唐
+        - generic [ref=f1e88]: 618–907年
+        - generic [ref=f1e89]:
+          - generic [ref=f1e90]: 人物 2,465
+          - generic [ref=f1e91]: 论断 7,309
+          - generic [ref=f1e92]: 篇目 464
+      - generic [ref=f1e93] [cursor=pointer]:
+        - generic [ref=f1e94]: 五代十国
+        - generic [ref=f1e95]: 907–979年
+        - generic [ref=f1e96]:
+          - generic [ref=f1e97]: 人物 3,594
+          - generic [ref=f1e98]: 论断 19,526
+          - generic [ref=f1e99]: 篇目 226
+      - generic [ref=f1e100] [cursor=pointer]:
+        - generic [ref=f1e101]: 宋
+        - generic [ref=f1e102]: 960–1279年
+        - generic [ref=f1e103]:
+          - generic [ref=f1e104]: 人物 3,751
+          - generic [ref=f1e105]: 论断 19,751
+          - generic [ref=f1e106]: 篇目 497
+      - generic [ref=f1e107] [cursor=pointer]:
+        - generic [ref=f1e108]: 辽
+        - generic [ref=f1e109]: 907–1125年
+        - generic [ref=f1e110]:
+          - generic [ref=f1e111]: 人物 1,344
+          - generic [ref=f1e112]: 论断 1,618
+          - generic [ref=f1e113]: 篇目 117
+      - generic [ref=f1e114] [cursor=pointer]:
+        - generic [ref=f1e115]: 金
+        - generic [ref=f1e116]: 1115–1234年
+        - generic [ref=f1e117]:
+          - generic [ref=f1e118]: 人物 1,689
+          - generic [ref=f1e119]: 论断 2,385
+          - generic [ref=f1e120]: 篇目 136
+      - generic [ref=f1e121] [cursor=pointer]:
+        - generic [ref=f1e122]: 元
+        - generic [ref=f1e123]: 1271–1368年
+        - generic [ref=f1e124]:
+          - generic [ref=f1e125]: 人物 2,487
+          - generic [ref=f1e126]: 论断 12,916
+          - generic [ref=f1e127]: 篇目 214
+      - generic [ref=f1e128] [cursor=pointer]:
+        - generic [ref=f1e129]: 明
+        - generic [ref=f1e130]: 1368–1644年
+        - generic [ref=f1e131]:
+          - generic [ref=f1e132]: 人物 1,874
+          - generic [ref=f1e133]: 论断 4,633
+          - generic [ref=f1e134]: 篇目 334
+      - generic [ref=f1e135] [cursor=pointer]:
+        - generic [ref=f1e136]: 清
+        - generic [ref=f1e137]: 1644–1912年
+        - generic [ref=f1e138]:
+          - generic [ref=f1e139]: 人物 4,405
+          - generic [ref=f1e140]: 论断 19,436
+          - generic [ref=f1e141]: 篇目 429
+  - generic [ref=f1e22]:
+    - generic [ref=f1e23]: 原文
+    - button "×" [ref=f1e24] [cursor=pointer]

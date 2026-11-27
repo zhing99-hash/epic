@@ -1,0 +1,356 @@
+{
+  "generated_at": "2026-11-12T10:19:45",
+  "source": "汉典古籍 gj.zdic.net（公版古籍）",
+  "books": [
+    {
+      "book": "三国志",
+      "chapters_total": 65,
+      "chapters_valid": 65,
+      "chars_valid": 551256,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/109/",
+      "failed_batches": 0,
+      "dynasties": [
+        "three-kingdoms"
+      ]
+    },
+    {
+      "book": "元史",
+      "chapters_total": 214,
+      "chapters_valid": 214,
+      "chars_valid": 1817036,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/81/",
+      "failed_batches": 0,
+      "dynasties": [
+        "yuan"
+      ]
+    },
+    {
+      "book": "北史",
+      "chapters_total": 100,
+      "chapters_valid": 100,
+      "chars_valid": 1326733,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/102/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "北齐书",
+      "chapters_total": 50,
+      "chapters_valid": 50,
+      "chars_valid": 256896,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/89/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "南史",
+      "chapters_total": 80,
+      "chapters_valid": 80,
+      "chars_valid": 797031,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/105/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "南齐书",
+      "chapters_total": 59,
+      "chapters_valid": 59,
+      "chars_valid": 361586,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/104/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "史记",
+      "chapters_total": 130,
+      "chapters_valid": 130,
+      "chars_valid": 703558,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/90/",
+      "failed_batches": 0,
+      "dynasties": [
+        "pre-qin",
+        "qin",
+        "han"
+      ]
+    },
+    {
+      "book": "史记三家注",
+      "chapters_total": 131,
+      "chapters_valid": 131,
+      "chars_valid": 1330183,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/92/",
+      "failed_batches": 0,
+      "dynasties": [
+        "pre-qin",
+        "qin",
+        "han"
+      ]
+    },
+    {
+      "book": "后汉书",
+      "chapters_total": 134,
+      "chapters_valid": 131,
+      "chars_valid": 1275159,
+      "empty_pages": [
+        "091_卷91",
+        "133_卷133",
+        "134_卷134"
+      ],
+      "source_url": "https://gj.zdic.net/shibu/67/",
+      "failed_batches": 0,
+      "dynasties": [
+        "han"
+      ]
+    },
+    {
+      "book": "周书",
+      "chapters_total": 50,
+      "chapters_valid": 50,
+      "chars_valid": 316506,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/86/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "宋书",
+      "chapters_total": 100,
+      "chapters_valid": 100,
+      "chars_valid": 844616,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/195/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "宋史",
+      "chapters_total": 497,
+      "chapters_valid": 496,
+      "chars_valid": 4860962,
+      "empty_pages": [
+        "084_卷八十四　志第三十七　律暦十七"
+      ],
+      "source_url": "https://gj.zdic.net/shibu/93/",
+      "failed_batches": 0,
+      "dynasties": [
+        "song-liao-jin"
+      ]
+    },
+    {
+      "book": "新五代史",
+      "chapters_total": 75,
+      "chapters_valid": 75,
+      "chars_valid": 355696,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/96/",
+      "failed_batches": 0,
+      "dynasties": [
+        "five-dyn"
+      ]
+    },
+    {
+      "book": "新唐书",
+      "chapters_total": 249,
+      "chapters_valid": 249,
+      "chars_valid": 2220296,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/192/",
+      "failed_batches": 0,
+      "dynasties": [
+        "tang"
+      ]
+    },
+    {
+      "book": "旧五代史",
+      "chapters_total": 151,
+      "chapters_valid": 151,
+      "chars_valid": 820525,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/99/",
+      "failed_batches": 0,
+      "dynasties": [
+        "five-dyn"
+      ]
+    },
+    {
+      "book": "旧唐书",
+      "chapters_total": 215,
+      "chapters_valid": 215,
+      "chars_valid": 2370171,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/197/",
+      "failed_batches": 0,
+      "dynasties": [
+        "tang"
+      ]
+    },
+    {
+      "book": "明史",
+      "chapters_total": 334,
+      "chapters_valid": 333,
+      "chars_valid": 3448004,
+      "empty_pages": [
+        "039_志第十五　曆九"
+      ],
+      "source_url": "https://gj.zdic.net/shibu/79/",
+      "failed_batches": 0,
+      "dynasties": [
+        "ming"
+      ]
+    },
+    {
+      "book": "晋书",
+      "chapters_total": 130,
+      "chapters_valid": 130,
+      "chars_valid": 1370746,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/107/",
+      "failed_batches": 0,
+      "dynasties": [
+        "jin"
+      ]
+    },
+    {
+      "book": "梁书",
+      "chapters_total": 56,
+      "chapters_valid": 56,
+      "chars_valid": 356088,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/101/",
+      "failed_batches": 1,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "汉书",
+      "chapters_total": 110,
+      "chapters_valid": 110,
+      "chars_valid": 1001628,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/100/",
+      "failed_batches": 0,
+      "dynasties": [
+        "han"
+      ]
+    },
+    {
+      "book": "清史稿",
+      "chapters_total": 429,
+      "chapters_valid": 428,
+      "chars_valid": 4585712,
+      "empty_pages": [
+        "030_志四"
+      ],
+      "source_url": "https://gj.zdic.net/shibu/103/",
+      "failed_batches": 104,
+      "dynasties": [
+        "qing"
+      ]
+    },
+    {
+      "book": "资治通鉴",
+      "chapters_total": 294,
+      "chapters_valid": 294,
+      "chars_valid": 3078837,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/78/",
+      "failed_batches": 0,
+      "dynasties": [
+        "pre-qin",
+        "qin",
+        "han",
+        "three-kingdoms",
+        "jin",
+        "south-north",
+        "sui",
+        "tang",
+        "five-dyn"
+      ]
+    },
+    {
+      "book": "辽史",
+      "chapters_total": 117,
+      "chapters_valid": 117,
+      "chars_valid": 376898,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/87/",
+      "failed_batches": 0,
+      "dynasties": [
+        "song-liao-jin"
+      ]
+    },
+    {
+      "book": "金史",
+      "chapters_total": 136,
+      "chapters_valid": 136,
+      "chars_valid": 1142957,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/84/",
+      "failed_batches": 0,
+      "dynasties": [
+        "song-liao-jin"
+      ]
+    },
+    {
+      "book": "陈书",
+      "chapters_total": 37,
+      "chapters_valid": 37,
+      "chars_valid": 196455,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/98/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    },
+    {
+      "book": "隋书",
+      "chapters_total": 85,
+      "chapters_valid": 85,
+      "chars_valid": 803192,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/83/",
+      "failed_batches": 0,
+      "dynasties": [
+        "sui"
+      ]
+    },
+    {
+      "book": "魏书",
+      "chapters_total": 131,
+      "chapters_valid": 131,
+      "chars_valid": 1081294,
+      "empty_pages": [],
+      "source_url": "https://gj.zdic.net/shibu/95/",
+      "failed_batches": 0,
+      "dynasties": [
+        "south-north"
+      ]
+    }
+  ],
+  "total_books": 27,
+  "total_chapters": 4159,
+  "total_chapters_valid": 4153,
+  "total_chars_valid": 37650021
+}

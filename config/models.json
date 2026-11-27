@@ -1,0 +1,61 @@
+{
+  "_readme": [
+    "LLM 报价表 —— scripts/llm_check.py 与成本核算读这里。",
+    "单位：currency 元 / 每百万 token。输入输出分开填，很多便宜模型的输出价是输入的 3-4 倍。",
+    "verified=false 表示「按公开页面抄的参考价，未逐字核对，随时可能变」。",
+    "换模型时只需要：① 往本文件加一条  ② 改 .env 三行（BASE_URL/API_KEY/MODEL）  ③ 跑 llm_check.py 自检。",
+    "价格填错不会导致跑错，只会让成本估算不准 —— 金额只用于选型对比，不参与任何数据判断。"
+  ],
+
+  "deepseek-chat": {
+    "in_per_mtok": 2.0,
+    "out_per_mtok": 8.0,
+    "cached_in_per_mtok": 0.5,
+    "currency": "CNY",
+    "verified": false,
+    "note": "本项目 2026-11 实测在用的基线模型；古籍繁体理解好，quote 保真度高"
+  },
+  "deepseek-reasoner": {
+    "in_per_mtok": 4.0,
+    "out_per_mtok": 16.0,
+    "cached_in_per_mtok": 1.0,
+    "currency": "CNY",
+    "verified": false,
+    "note": "推理模型，抽取任务不需要思维链，成本翻倍且更容易输出超长废话"
+  },
+  "qwen-plus": {
+    "in_per_mtok": 0.8,
+    "out_per_mtok": 2.0,
+    "currency": "CNY",
+    "verified": false,
+    "note": "阿里通义；OpenAI 兼容模式 endpoint 见 .env 注释"
+  },
+  "qwen-turbo": {
+    "in_per_mtok": 0.3,
+    "out_per_mtok": 0.6,
+    "currency": "CNY",
+    "verified": false,
+    "note": "更便宜档；速度优先，古籍长句的 quote 保真度需实测"
+  },
+  "glm-4-plus": {
+    "in_per_mtok": 50.0,
+    "out_per_mtok": 50.0,
+    "currency": "CNY",
+    "verified": false,
+    "note": "智谱旗舰；价格明显高于本任务所需"
+  },
+  "glm-4-flash": {
+    "in_per_mtok": 0.0,
+    "out_per_mtok": 0.0,
+    "currency": "CNY",
+    "verified": false,
+    "note": "免费档；速度受限，适合先验证流程再决定是否付费"
+  },
+  "qwen2.5:14b": {
+    "in_per_mtok": 0.0,
+    "out_per_mtok": 0.0,
+    "currency": "CNY",
+    "verified": true,
+    "note": "本地 ollama，零成本；古籍繁体理解弱于云端，抽取密度会明显下降"
+  }
+}
