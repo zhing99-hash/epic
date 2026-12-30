@@ -37,6 +37,26 @@
         font-variant-numeric:tabular-nums}
   .meta b{color:var(--txt2);font-weight:600}
 
+  #visitSettings{flex:none;color:var(--txt2);font-size:13px;padding:6px 2px}
+  #visitSettings:hover,#visitSettings[aria-expanded="true"]{color:var(--gold)}
+  #visitChoice{position:fixed;z-index:60;right:16px;top:62px;width:min(360px,calc(100vw - 32px));
+        padding:18px;background:var(--panel);border:1px solid var(--gold-dim);border-radius:10px;
+        box-shadow:0 12px 32px #0007;max-height:calc(100vh - 80px);overflow:auto}
+  #visitChoice p{font-size:13px;color:var(--txt2);margin:8px 0 14px}
+  #visitChoice .options{display:flex;gap:10px}
+  #visitChoice button{border:1px solid var(--gold-dim);border-radius:6px;padding:6px 12px;flex:1}
+  #visitChoice button:hover{background:#30271a;color:var(--gold)}
+  @media(max-width:1050px){
+    header:has(#visitSettings:not([hidden])){gap:12px;padding:0 12px}
+    header:has(#visitSettings:not([hidden])) .meta{display:none}
+    header:has(#visitSettings:not([hidden])) .tabs{overflow-x:auto;white-space:nowrap;margin-right:auto}
+    header:has(#visitSettings:not([hidden])) .brand{flex:none}
+  }
+  @media(max-width:600px){
+    header:has(#visitSettings:not([hidden])) .brand b{display:none}
+    #visitChoice{top:auto;bottom:16px}
+  }
+
   main{flex:1;display:flex;min-height:0}
   aside{width:272px;flex:0 0 auto;border-right:1px solid var(--line);display:flex;
         flex-direction:column;min-height:0;background:var(--panel)}
@@ -255,7 +275,17 @@
     <button data-tab="text">原文检索</button>
   </nav>
   <div class="meta" id="meta"></div>
+  <button id="visitSettings" aria-controls="visitChoice" aria-expanded="false" hidden>统计设置</button>
 </header>
+
+<div id="visitChoice" role="region" aria-labelledby="visitTitle" hidden>
+  <strong id="visitTitle">是否允许统计访问量？</strong>
+  <p>为统计浏览量和访客数，本站会在浏览器保存随机访客编号，并将编号、时区和语言发送给 io011.com。统计不含搜索内容、人物信息或网址参数。拒绝不影响浏览，随时可在“统计设置”中撤回。</p>
+  <div class="options">
+    <button id="visitDeny">不允许</button>
+    <button id="visitAllow">允许统计</button>
+  </div>
+</div>
 
 <main>
   <aside id="side">
@@ -1315,21 +1345,79 @@ $("#q").oninput = ev => {
 })();
 
 ;(function io011PageView() {
-  const enabled = false; // 接收端验收并接入本站隐私选择后，在获准的发布中开启
+  const enabled = true;
   const projectId = 'epic';
   const origin = 'https://epic.io011.com';
   const page = '/';
   if (!enabled || typeof window === 'undefined' || window.top !== window) return;
 
-  function allowed() {
+  function publicPage() {
     return location.origin === origin && [page, page + 'index.html'].includes(location.pathname)
-      && document.getElementById('dynScreen') && !document.getElementById('keybox')
-      && !navigator.globalPrivacyControl && navigator.doNotTrack !== '1';
+      && document.getElementById('dynScreen') && !document.getElementById('keybox');
   }
+  if (!publicPage()) return;
+
+  const settings = document.getElementById('visitSettings');
+  const panel = document.getElementById('visitChoice');
+  const title = document.getElementById('visitTitle');
+  const allow = document.getElementById('visitAllow');
+  const deny = document.getElementById('visitDeny');
+  if (!settings || !panel || !title || !allow || !deny || settings.dataset.ready) return;
+  settings.dataset.ready = '1';
+  const preference = 'epic-visit-consent-v1';
+  let storageFailed = false;
+  function choice() {
+    if (storageFailed) return 'unavailable';
+    if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return 'protected';
+    try { return localStorage.getItem(preference); }
+    catch { return 'unavailable'; }
+  }
+
+  function showPanel(open) {
+    const state = choice();
+    const active = state === 'allow';
+    const restricted = state === 'protected' || state === 'unavailable';
+    title.textContent = state === 'protected' ? '浏览器已要求停止追踪'
+      : state === 'unavailable' ? '无法保存选择，访问统计已关闭'
+      : active ? '你已允许访问统计' : '是否允许统计访问量？';
+    deny.textContent = active ? '撤回同意' : '不允许';
+    allow.hidden = active || restricted;
+    panel.hidden = !open;
+    settings.setAttribute('aria-expanded', String(open));
+  }
+
+  function decide(value) {
+    try {
+      localStorage.setItem(preference, value);
+      if (value === 'deny') localStorage.removeItem('io011-visitor-id');
+    } catch {
+      storageFailed = true;
+      showPanel(true);
+      return;
+    }
+    showPanel(false);
+    settings.focus();
+    if (value === 'allow') start();
+  }
+  settings.hidden = false;
+  settings.onclick = () => showPanel(panel.hidden);
+  deny.onclick = () => decide('deny');
+  allow.onclick = () => decide('allow');
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !panel.hidden) {
+      showPanel(false);
+      settings.focus();
+    }
+  });
+  window.addEventListener('storage', event => {
+    if (event.key === preference || event.key === null) showPanel(false);
+  });
+  showPanel(choice() === null);
 
   function start() {
     try {
-      if (!allowed() || window.Io011Tracker || document.querySelector('script[data-project][src*="tracker.js"]')) return;
+      if (document.readyState !== 'complete' || !publicPage() || choice() !== 'allow') return;
+      if (window.Io011Tracker || document.querySelector('script[data-project][src*="tracker.js"]')) return;
       const tag = document.createElement('script');
       tag.async = true;
       tag.src = 'https://io011.com/tracker.js';
@@ -1343,7 +1431,7 @@ $("#q").oninput = ev => {
       tag.onload = function () {
         try {
           tag.onload = null;
-          if (performance.now() > deadline || !allowed()) return;
+          if (performance.now() > deadline || !publicPage() || choice() !== 'allow') return;
           const api = window.Io011Tracker;
           if (api?.projectId !== projectId || api.base !== 'https://io011.com') return;
           void api.track({ path: page, referrer: '' }).catch(() => {});
