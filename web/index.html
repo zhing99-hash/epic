@@ -1313,6 +1313,49 @@ $("#q").oninput = ev => {
     }
   } catch (e) { /* askKey 已在 api() 里触发 */ }
 })();
+
+;(function io011PageView() {
+  const enabled = false; // 接收端验收并接入本站隐私选择后，在获准的发布中开启
+  const projectId = 'epic';
+  const origin = 'https://epic.io011.com';
+  const page = '/';
+  if (!enabled || typeof window === 'undefined' || window.top !== window) return;
+
+  function allowed() {
+    return location.origin === origin && [page, page + 'index.html'].includes(location.pathname)
+      && document.getElementById('dynScreen') && !document.getElementById('keybox')
+      && !navigator.globalPrivacyControl && navigator.doNotTrack !== '1';
+  }
+
+  function start() {
+    try {
+      if (!allowed() || window.Io011Tracker || document.querySelector('script[data-project][src*="tracker.js"]')) return;
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://io011.com/tracker.js';
+      tag.crossOrigin = 'anonymous';
+      tag.integrity = 'sha384-JD65KGX9xsGpGHbiecfSEqEH9e5j6bf6Qzco0KVfA7KP2qtAlFIZf150Sjq5Tz6F';
+      tag.referrerPolicy = 'no-referrer';
+      tag.dataset.project = projectId;
+      tag.dataset.auto = 'off';
+      tag.dataset.path = page;
+      const deadline = performance.now() + 8000;
+      tag.onload = function () {
+        try {
+          tag.onload = null;
+          if (performance.now() > deadline || !allowed()) return;
+          const api = window.Io011Tracker;
+          if (api?.projectId !== projectId || api.base !== 'https://io011.com') return;
+          void api.track({ path: page, referrer: '' }).catch(() => {});
+        } catch { /* 统计失败不影响图谱 */ }
+      };
+      document.head.appendChild(tag);
+    } catch { /* 不重试，不阻塞业务 */ }
+  }
+
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, { once: true });
+})();
 </script>
 </body>
 </html>
